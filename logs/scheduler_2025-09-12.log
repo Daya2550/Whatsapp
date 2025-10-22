@@ -1,0 +1,22 @@
+[2025-09-12 15:48:21] [INFO] [SENDER:0] Starting dynamic scheduler processing
+[2025-09-12 15:48:21] [INFO] [SENDER:0] Processing one-time scheduled messages
+[2025-09-12 15:48:21] [INFO] [SENDER:0] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-12 15:48:21] [INFO] [SENDER:0] Processing recurring schedules
+[2025-09-12 15:48:21] [INFO] [SENDER:0] Processing recurring schedule ID: 25 - hi
+[2025-09-12 15:48:21] [INFO] [SENDER:0] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 1
+[2025-09-12 15:48:21] [INFO] [SENDER:0] Processing special dates
+[2025-09-12 15:48:21] [INFO] [SENDER:0] Special dates completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-12 15:48:21] [INFO] [SENDER:0] Dynamic scheduler processing completed
+[2025-09-12 15:48:21] [INFO] [SENDER:0] Starting scheduled message processing
+[2025-09-12 15:48:21] [INFO] [SENDER:0] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-12 15:52:20] [INFO] [SENDER:0] Starting dynamic scheduler processing
+[2025-09-12 15:52:20] [INFO] [SENDER:0] Processing one-time scheduled messages
+[2025-09-12 15:52:20] [INFO] [SENDER:0] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-12 15:52:20] [INFO] [SENDER:0] Processing recurring schedules
+[2025-09-12 15:52:20] [INFO] [SENDER:0] Processing recurring schedule ID: 25 - hi
+[2025-09-12 15:52:20] [INFO] [SENDER:0] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-12 15:52:20] [INFO] [SENDER:0] Processing special dates
+[2025-09-12 15:52:20] [INFO] [SENDER:0] Special dates completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-12 15:52:20] [INFO] [SENDER:0] Dynamic scheduler processing completed
+[2025-09-12 15:52:20] [INFO] [SENDER:0] Starting scheduled message processing
+[2025-09-12 15:52:20] [INFO] [SENDER:0] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0

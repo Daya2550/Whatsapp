@@ -1,0 +1,110 @@
+[2025-09-10 15:56:04] Whapi request {"instanceId":186,"to":"+918010094034","type":"text"}
+[2025-09-10 15:56:07] Whapi response {"status":200,"body":{"success":true,"message":"text sent successfully","response":{"id":"true_918010094034@c.us_3EB0CA92AC9E3E0C2F4EA2_out","to":"918010094034@c.us","timestamp":1757519766}}}
+[2025-09-10 15:57:19] Whapi request {"instanceId":186,"to":"+918010094034","type":"text"}
+[2025-09-10 15:57:20] Whapi response {"status":200,"body":{"success":true,"message":"text sent successfully","response":{"id":"true_918010094034@c.us_3EB0DB1042D9EFB910A0AF_out","to":"918010094034@c.us","timestamp":1757519839}}}
+[2025-09-10 15:59:19] Whapi request {"instanceId":186,"to":"+918010094034","type":"text"}
+[2025-09-10 15:59:19] Whapi response {"status":200,"body":{"success":true,"message":"text sent successfully","response":{"id":"true_918010094034@c.us_3EB0C034811A977C853358_out","to":"918010094034@c.us","timestamp":1757519959}}}
+[2025-09-10 15:59:43] Whapi request {"instanceId":186,"to":"+918010094034","type":"text"}
+[2025-09-10 15:59:44] Whapi response {"status":200,"body":{"success":true,"message":"text sent successfully","response":{"id":"true_918010094034@c.us_3EB08A7AE5F9D6FE0EAC6D_out","to":"918010094034@c.us","timestamp":1757519983}}}
+[2025-09-10 16:01:28] Whapi request {"instanceId":186,"to":"+918010094034","type":"text"}
+[2025-09-10 16:01:29] Whapi response {"status":200,"body":{"success":true,"message":"text sent successfully","response":{"id":"true_918010094034@c.us_3EB0D1E83838EBF5F66BA1_out","to":"918010094034@c.us","timestamp":1757520088}}}
+[2025-09-10 16:01:45] Whapi request {"instanceId":186,"to":"+918010094034","type":"text"}
+[2025-09-10 16:01:46] Whapi response {"status":200,"body":{"success":true,"message":"text sent successfully","response":{"id":"true_918010094034@c.us_3EB0444AD9B6BA12F6E192_out","to":"918010094034@c.us","timestamp":1757520105}}}
+[2025-09-10 16:02:30] Whapi request {"instanceId":186,"to":"+918010094034","type":"text"}
+[2025-09-10 16:02:31] Whapi response {"status":200,"body":{"success":true,"message":"text sent successfully","response":{"id":"true_918010094034@c.us_3EB0D1C90C4687B3E0EE81_out","to":"918010094034@c.us","timestamp":1757520150}}}
+[2025-09-10 16:02:31] Whapi request {"instanceId":186,"to":"+918010094034","type":"text"}
+[2025-09-10 16:02:32] Whapi response {"status":200,"body":{"success":true,"message":"text sent successfully","response":{"id":"true_918010094034@c.us_3EB0FFB821D1499946BBA5_out","to":"918010094034@c.us","timestamp":1757520151}}}
+[2025-09-10 16:03:13] Whapi request {"instanceId":186,"to":"+918010094034","type":"text"}
+[2025-09-10 16:03:14] Whapi response {"status":200,"body":{"success":true,"message":"text sent successfully","response":{"id":"true_918010094034@c.us_3EB004D45A4EC23BDBB1B1_out","to":"918010094034@c.us","timestamp":1757520194}}}
+[2025-09-10 16:03:15] Whapi request {"instanceId":186,"to":"+918010094034","type":"text"}
+[2025-09-10 16:03:15] Whapi response {"status":200,"body":{"success":true,"message":"text sent successfully","response":{"id":"true_918010094034@c.us_3EB0BC1AFA5533001F6D22_out","to":"918010094034@c.us","timestamp":1757520195}}}
+[2025-09-10 16:03:25] Whapi request {"instanceId":186,"to":"+918010094034","type":"text"}
+[2025-09-10 16:03:26] Whapi response {"status":200,"body":{"success":true,"message":"text sent successfully","response":{"id":"true_918010094034@c.us_3EB0125CB9F2F2DF19B850_out","to":"918010094034@c.us","timestamp":1757520205}}}
+[2025-09-10 16:14:40] Whapi request {"instanceId":186,"to":"+918010094034","type":"text"}
+[2025-09-10 16:14:41] Whapi response {"status":200,"body":{"success":true,"message":"text sent successfully","response":{"id":"true_918010094034@c.us_3EB0D2B18D2BAAF14FBF97_out","to":"918010094034@c.us","timestamp":1757520881}}}
+[2025-09-10 16:17:16] Whapi request {"instanceId":186,"to":"+918010094034","type":"text"}
+[2025-09-10 16:17:17] Whapi response {"status":200,"body":{"success":true,"message":"text sent successfully","response":{"id":"true_918010094034@c.us_3EB0326C6DADAC1EC04B3D_out","to":"918010094034@c.us","timestamp":1757521037}}}
+[2025-09-10 16:17:37] Whapi request {"instanceId":186,"to":"+918010094034","type":"text"}
+[2025-09-10 16:17:38] Whapi response {"status":200,"body":{"success":true,"message":"text sent successfully","response":{"id":"true_918010094034@c.us_3EB0B02E48D0336D1D5916_out","to":"918010094034@c.us","timestamp":1757521057}}}
+[2025-09-10 16:18:31] Whapi request {"instanceId":186,"to":"+918010094034","type":"text"}
+[2025-09-10 16:18:32] Whapi response {"status":200,"body":{"success":true,"message":"text sent successfully","response":{"id":"true_918010094034@c.us_3EB0B29493CBC822A15B3E_out","to":"918010094034@c.us","timestamp":1757521112}}}
+[2025-09-10 16:19:00] Whapi request {"instanceId":186,"to":"+918010094034","type":"text"}
+[2025-09-10 16:19:01] Whapi response {"status":200,"body":{"success":true,"message":"text sent successfully","response":{"id":"true_918010094034@c.us_3EB0BB55AC53F993F44B70_out","to":"918010094034@c.us","timestamp":1757521140}}}
+[2025-09-10 16:32:09] Whapi request {"instanceId":186,"to":"+918010094034","type":"text"}
+[2025-09-10 16:32:10] Whapi response {"status":200,"body":{"success":true,"message":"text sent successfully","response":{"id":"true_918010094034@c.us_3EB0912AC65BFE661E8524_out","to":"918010094034@c.us","timestamp":1757521929}}}
+[2025-09-10 16:44:02] Whapi request {"instanceId":186,"to":"+918010094034","type":"text"}
+[2025-09-10 16:44:03] Whapi response {"status":200,"body":{"success":true,"message":"text sent successfully","response":{"id":"true_918010094034@c.us_3EB0287E1592362F69AEC6_out","to":"918010094034@c.us","timestamp":1757522642}}}
+[2025-09-10 16:44:03] Whapi request {"instanceId":186,"to":"+918669458339","type":"text"}
+[2025-09-10 16:44:04] Whapi response {"status":200,"body":{"success":true,"message":"text sent successfully","response":{"id":"true_918669458339@c.us_3EB0D7F42B1B56F3BF8985","to":"918669458339@c.us","timestamp":1757522643}}}
+[2025-09-10 17:41:51] Whapi request {"instanceId":186,"to":"+918010094034","type":"text"}
+[2025-09-10 17:41:52] Whapi response {"status":200,"body":{"success":true,"message":"text sent successfully","response":{"id":"true_918010094034@c.us_3EB00AF36A0B42667D0D30_out","to":"918010094034@c.us","timestamp":1757526111}}}
+[2025-09-10 18:31:25] Whapi request {"instanceId":197,"to":"+918010094034","type":"text"}
+[2025-09-10 18:31:26] Whapi response {"status":200,"body":{"success":true,"message":"text sent successfully","response":{"id":"true_918010094034@c.us_3EB045F7D0E94AC984BECF_out","to":"918010094034@c.us","timestamp":1757529086}}}
+[2025-09-10 18:31:27] Whapi request {"instanceId":197,"to":"+918010094034","type":"text"}
+[2025-09-10 18:31:27] Whapi response {"status":200,"body":{"success":true,"message":"text sent successfully","response":{"id":"true_918010094034@c.us_3EB072988335134A28153F_out","to":"918010094034@c.us","timestamp":1757529087}}}
+[2025-09-11 04:59:05] Whapi request {"instanceId":197,"to":"+918010094034","type":"text"}
+[2025-09-11 04:59:07] Whapi response {"status":200,"body":{"success":true,"message":"text sent successfully","response":{"id":"true_918010094034@c.us_3EB0E99EF5E5B5F2D23D00_out","to":"918010094034@c.us","timestamp":1757566746}}}
+[2025-09-11 04:59:08] Whapi request {"instanceId":197,"to":"+917028844513","type":"text"}
+[2025-09-11 04:59:09] Whapi response {"status":200,"body":{"success":true,"message":"text sent successfully","response":{"id":"true_917028844513@c.us_3EB0067E297D22ADFD9D51","to":"917028844513@c.us","timestamp":1757566748}}}
+[2025-09-11 04:59:09] Whapi request {"instanceId":197,"to":"+918010094034","type":"text"}
+[2025-09-11 04:59:10] Whapi response {"status":200,"body":{"success":true,"message":"text sent successfully","response":{"id":"true_918010094034@c.us_3EB043252B49F0D96469E1_out","to":"918010094034@c.us","timestamp":1757566749}}}
+[2025-09-11 06:06:35] Whapi request {"instanceId":197,"to":"+918010094034","type":"text"}
+[2025-09-11 06:06:37] Whapi response {"status":200,"body":{"success":true,"message":"text sent successfully","response":{"id":"true_918010094034@c.us_3EB034EB9CC4BE41FA8B25_out","to":"918010094034@c.us","timestamp":1757570796}}}
+[2025-09-11 06:06:38] Whapi request {"instanceId":197,"to":"+918010094034","type":"text"}
+[2025-09-11 06:06:40] Whapi response {"status":200,"body":{"success":true,"message":"text sent successfully","response":{"id":"true_918010094034@c.us_3EB0F10A24BC3F8C309F27_out","to":"918010094034@c.us","timestamp":1757570798}}}
+[2025-09-11 06:06:41] Whapi request {"instanceId":197,"to":"+918010094034","type":"text"}
+[2025-09-11 06:06:43] Whapi response {"status":200,"body":{"success":true,"message":"text sent successfully","response":{"id":"true_918010094034@c.us_3EB04539963ACA5A54389C_out","to":"918010094034@c.us","timestamp":1757570800}}}
+[2025-09-11 06:06:43] Whapi request {"instanceId":197,"to":"+918010094034","type":"text"}
+[2025-09-11 06:06:44] Whapi response {"status":200,"body":{"success":true,"message":"text sent successfully","response":{"id":"true_918010094034@c.us_3EB0F53FC928E27D801CE1_out","to":"918010094034@c.us","timestamp":1757570803}}}
+[2025-09-11 06:07:08] Whapi request {"instanceId":197,"to":"+918010094034","type":"text"}
+[2025-09-11 06:07:09] Whapi response {"status":200,"body":{"success":true,"message":"text sent successfully","response":{"id":"true_918010094034@c.us_3EB030C9DA4ECD3E012D68_out","to":"918010094034@c.us","timestamp":1757570828}}}
+[2025-09-11 06:09:59] Whapi request {"instanceId":197,"to":"+919011813489","type":"text"}
+[2025-09-11 06:10:02] Whapi response {"status":200,"body":{"success":true,"message":"text sent successfully","response":{"id":"true_919011813489@c.us_3EB04522F4810951A80B3D","to":"919011813489@c.us","timestamp":1757571000}}}
+[2025-09-11 07:18:39] Whapi request {"instanceId":197,"to":"+918010094034","type":"text"}
+[2025-09-11 07:18:39] Whapi response {"status":200,"body":{"success":true,"message":"text sent successfully","response":{"id":"true_918010094034@c.us_3EB0F94620FAC1C7A65F8D_out","to":"918010094034@c.us","timestamp":1757575118}}}
+[2025-09-11 07:18:46] Whapi request {"instanceId":197,"to":"+918010094034","type":"text"}
+[2025-09-11 07:18:47] Whapi response {"status":200,"body":{"success":true,"message":"text sent successfully","response":{"id":"true_918010094034@c.us_3EB0F402C0397E4228891F_out","to":"918010094034@c.us","timestamp":1757575125}}}
+[2025-09-11 07:20:30] Whapi request {"instanceId":197,"to":"+917028844513","type":"text"}
+[2025-09-11 07:20:33] Whapi response {"status":200,"body":{"success":true,"message":"text sent successfully","response":{"id":"true_917028844513@c.us_3EB0C931753EAD3595E451","to":"917028844513@c.us","timestamp":1757575229}}}
+[2025-09-11 07:21:21] Whapi request {"instanceId":197,"to":"+917028844513","type":"text"}
+[2025-09-11 07:21:22] Whapi response {"status":200,"body":{"success":true,"message":"text sent successfully","response":{"id":"true_917028844513@c.us_3EB0BB48E20925C7F20BF9","to":"917028844513@c.us","timestamp":1757575280}}}
+[2025-09-11 07:33:30] Whapi request {"instanceId":197,"to":"+918010094034","type":"text"}
+[2025-09-11 07:33:31] Whapi response {"status":200,"body":{"success":true,"message":"text sent successfully","response":{"id":"true_918010094034@c.us_3EB01AD676DEC514702A01_out","to":"918010094034@c.us","timestamp":1757576010}}}
+[2025-09-11 07:35:30] Whapi request {"instanceId":197,"to":"+918010094034","type":"text"}
+[2025-09-11 07:35:30] Whapi response {"status":200,"body":{"success":true,"message":"text sent successfully","response":{"id":"true_918010094034@c.us_3EB094CD2E3243E5023608_out","to":"918010094034@c.us","timestamp":1757576129}}}
+[2025-09-11 07:37:18] Whapi request {"instanceId":197,"to":"+918010094034","type":"text"}
+[2025-09-11 07:37:19] Whapi response {"status":200,"body":{"success":true,"message":"text sent successfully","response":{"id":"true_918010094034@c.us_3EB0E8FF0D4E2DA0F58048_out","to":"918010094034@c.us","timestamp":1757576237}}}
+[2025-09-11 07:46:19] Whapi request {"instanceId":197,"to":"+917028844513","type":"text"}
+[2025-09-11 07:46:20] Whapi response {"status":200,"body":{"success":true,"message":"text sent successfully","response":{"id":"true_917028844513@c.us_3EB0DA0DA99C60B1BE4E3E","to":"917028844513@c.us","timestamp":1757576778}}}
+[2025-09-11 07:56:46] Whapi request {"instanceId":197,"to":"+918669458339","type":"text"}
+[2025-09-11 07:56:47] Whapi response {"status":200,"body":{"success":true,"message":"text sent successfully","response":{"id":"true_918669458339@c.us_3EB02F400FC95D6A2E16D7","to":"918669458339@c.us","timestamp":1757577405}}}
+[2025-09-11 07:56:47] Whapi request {"instanceId":197,"to":"+919420147052","type":"text"}
+[2025-09-11 07:56:47] Whapi response {"status":200,"body":{"success":true,"message":"text sent successfully","response":{"id":"true_919420147052@c.us_3EB0BD2A398DE7378ECDF3","to":"919420147052@c.us","timestamp":1757577406}}}
+[2025-09-11 07:58:43] Whapi request {"instanceId":197,"to":"+918010094034","type":"text"}
+[2025-09-11 07:58:44] Whapi response {"status":200,"body":{"success":true,"message":"text sent successfully","response":{"id":"true_918010094034@c.us_3EB00B055B6FDD8A740A5A_out","to":"918010094034@c.us","timestamp":1757577522}}}
+[2025-09-11 08:01:14] Whapi request {"instanceId":197,"to":"+918669458339","type":"text"}
+[2025-09-11 08:01:15] Whapi response {"status":200,"body":{"success":true,"message":"text sent successfully","response":{"id":"true_918669458339@c.us_3EB074147B1E3685999786","to":"918669458339@c.us","timestamp":1757577674}}}
+[2025-09-11 08:01:15] Whapi request {"instanceId":197,"to":"+919420147052","type":"text"}
+[2025-09-11 08:01:16] Whapi response {"status":200,"body":{"success":true,"message":"text sent successfully","response":{"id":"true_919420147052@c.us_3EB0EDD4B73A6FC9C09630","to":"919420147052@c.us","timestamp":1757577675}}}
+[2025-09-11 08:07:23] Whapi request {"instanceId":197,"to":"+918010094034","type":"text"}
+[2025-09-11 08:07:24] Whapi response {"status":200,"body":{"success":true,"message":"text sent successfully","response":{"id":"true_918010094034@c.us_3EB06A95FE502DFDEA401E_out","to":"918010094034@c.us","timestamp":1757578042}}}
+[2025-09-11 08:07:35] Whapi request {"instanceId":197,"to":"+917028844513","type":"text"}
+[2025-09-11 08:07:35] Whapi response {"status":200,"body":{"success":true,"message":"text sent successfully","response":{"id":"true_917028844513@c.us_3EB0A46F11B33E6E890B00","to":"917028844513@c.us","timestamp":1757578054}}}
+[2025-09-11 08:07:50] Whapi request {"instanceId":197,"to":"+918010094034","type":"text"}
+[2025-09-11 08:07:51] Whapi response {"status":200,"body":{"success":true,"message":"text sent successfully","response":{"id":"true_918010094034@c.us_3EB08ACB141D300B6A595D_out","to":"918010094034@c.us","timestamp":1757578070}}}
+[2025-09-11 08:07:51] Whapi request {"instanceId":197,"to":"+917028844513","type":"text"}
+[2025-09-11 08:07:52] Whapi response {"status":200,"body":{"success":true,"message":"text sent successfully","response":{"id":"true_917028844513@c.us_3EB02FE6C30E983F8BA127","to":"917028844513@c.us","timestamp":1757578071}}}
+[2025-09-11 08:08:36] Whapi request {"instanceId":197,"to":"+918010094034","type":"text"}
+[2025-09-11 08:08:36] Whapi response {"status":200,"body":{"success":true,"message":"text sent successfully","response":{"id":"true_918010094034@c.us_3EB0A53F7C7CA24397C7FF_out","to":"918010094034@c.us","timestamp":1757578115}}}
+[2025-09-11 08:08:46] Whapi request {"instanceId":197,"to":"+918010094034","type":"text"}
+[2025-09-11 08:08:46] Whapi response {"status":200,"body":{"success":true,"message":"text sent successfully","response":{"id":"true_918010094034@c.us_3EB0CC9635D4A7C68E4C5C_out","to":"918010094034@c.us","timestamp":1757578125}}}
+[2025-09-11 08:09:48] Whapi request {"instanceId":197,"to":"+918010094034","type":"text"}
+[2025-09-11 08:09:49] Whapi response {"status":200,"body":{"success":true,"message":"text sent successfully","response":{"id":"true_918010094034@c.us_3EB0C8F471993EE9F69F06_out","to":"918010094034@c.us","timestamp":1757578187}}}
+[2025-09-11 08:13:03] Whapi request {"instanceId":197,"to":"+917028844513","type":"text"}
+[2025-09-11 08:13:04] Whapi response {"status":200,"body":{"success":true,"message":"text sent successfully","response":{"id":"true_917028844513@c.us_3EB0EA06AC73E6666F6DC7","to":"917028844513@c.us","timestamp":1757578382}}}
+[2025-09-11 08:14:09] Whapi request {"instanceId":197,"to":"+917028844513","type":"text"}
+[2025-09-11 08:14:10] Whapi response {"status":200,"body":{"success":true,"message":"text sent successfully","response":{"id":"true_917028844513@c.us_3EB0A39B5827B6A3F450C4","to":"917028844513@c.us","timestamp":1757578448}}}
+[2025-09-11 09:01:30] Whapi request {"instanceId":197,"to":"+917028844513","type":"text"}
+[2025-09-11 09:01:31] Whapi response {"status":200,"body":{"success":true,"message":"text sent successfully","response":{"id":"true_917028844513@c.us_3EB0D8FF65A4EB308BC6E0","to":"917028844513@c.us","timestamp":1757581290}}}
+[2025-09-12 15:48:21] Whapi request {"instanceId":197,"to":"+918010094034","type":"text"}
+[2025-09-12 15:48:21] Whapi cURL error {"error":"Could not resolve host: whapi.co"}

@@ -1,0 +1,1368 @@
+[2025-09-11 04:59:05] [INFO] [SENDER:ALL] Starting dynamic scheduler processing
+[2025-09-11 04:59:05] [INFO] [SENDER:ALL] Processing one-time scheduled messages
+[2025-09-11 04:59:05] [INFO] [SENDER:ALL] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 04:59:05] [INFO] [SENDER:ALL] Processing recurring schedules
+[2025-09-11 04:59:05] [INFO] [SENDER:ALL] Processing recurring schedule ID: 22 - ss
+[2025-09-11 04:59:05] [INFO] [SENDER:ALL] Processing recurring schedule ID: 21 - o
+[2025-09-11 04:59:05] [INFO] [SENDER:ALL] Error processing recurring schedule ID 21: SQLSTATE[22007]: Invalid datetime format: 1292 Incorrect datetime value: '' for column 'next_run_time' at row 1
+[2025-09-11 04:59:05] [INFO] [SENDER:ALL] Processing recurring schedule ID: 24 - w
+[2025-09-11 04:59:08] [INFO] [SENDER:ALL] Processing recurring schedule ID: 23 - d
+[2025-09-11 04:59:10] [INFO] [SENDER:ALL] Recurring schedules completed. Processed: 3, Sent: 3, Failed: 1
+[2025-09-11 04:59:10] [INFO] [SENDER:ALL] Processing special dates
+[2025-09-11 04:59:10] [INFO] [SENDER:ALL] Processing special date: dj for Dayanand Navnath Jagdale
+[2025-09-11 04:59:10] [INFO] [SENDER:ALL] Error processing special date ID 12: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 04:59:10] [INFO] [SENDER:ALL] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 04:59:10] [INFO] [SENDER:ALL] Dynamic scheduler processing completed
+[2025-09-11 04:59:10] [INFO] [SENDER:4] Starting dynamic scheduler processing
+[2025-09-11 04:59:10] [INFO] [SENDER:4] Processing one-time scheduled messages
+[2025-09-11 04:59:10] [INFO] [SENDER:4] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 04:59:10] [INFO] [SENDER:4] Processing recurring schedules
+[2025-09-11 04:59:10] [INFO] [SENDER:4] Processing recurring schedule ID: 22 - ss
+[2025-09-11 04:59:10] [INFO] [SENDER:4] Processing recurring schedule ID: 21 - o
+[2025-09-11 04:59:10] [INFO] [SENDER:4] Error processing recurring schedule ID 21: SQLSTATE[22007]: Invalid datetime format: 1292 Incorrect datetime value: '' for column 'next_run_time' at row 1
+[2025-09-11 04:59:10] [INFO] [SENDER:4] Processing recurring schedule ID: 24 - w
+[2025-09-11 04:59:10] [INFO] [SENDER:4] Processing recurring schedule ID: 23 - d
+[2025-09-11 04:59:10] [INFO] [SENDER:4] Recurring schedules completed. Processed: 3, Sent: 0, Failed: 1
+[2025-09-11 04:59:10] [INFO] [SENDER:4] Processing special dates
+[2025-09-11 04:59:10] [INFO] [SENDER:4] Processing special date: dj for Dayanand Navnath Jagdale
+[2025-09-11 04:59:10] [INFO] [SENDER:4] Error processing special date ID 12: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 04:59:10] [INFO] [SENDER:4] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 04:59:10] [INFO] [SENDER:4] Dynamic scheduler processing completed
+[2025-09-11 04:59:43] [INFO] [SENDER:ALL] Starting dynamic scheduler processing
+[2025-09-11 04:59:43] [INFO] [SENDER:ALL] Processing one-time scheduled messages
+[2025-09-11 04:59:43] [INFO] [SENDER:ALL] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 04:59:43] [INFO] [SENDER:ALL] Processing recurring schedules
+[2025-09-11 04:59:43] [INFO] [SENDER:ALL] Processing recurring schedule ID: 22 - ss
+[2025-09-11 04:59:43] [INFO] [SENDER:ALL] Processing recurring schedule ID: 21 - o
+[2025-09-11 04:59:43] [INFO] [SENDER:ALL] Error processing recurring schedule ID 21: SQLSTATE[22007]: Invalid datetime format: 1292 Incorrect datetime value: '' for column 'next_run_time' at row 1
+[2025-09-11 04:59:43] [INFO] [SENDER:ALL] Processing recurring schedule ID: 24 - w
+[2025-09-11 04:59:43] [INFO] [SENDER:ALL] Processing recurring schedule ID: 23 - d
+[2025-09-11 04:59:43] [INFO] [SENDER:ALL] Recurring schedules completed. Processed: 3, Sent: 0, Failed: 1
+[2025-09-11 04:59:43] [INFO] [SENDER:ALL] Processing special dates
+[2025-09-11 04:59:43] [INFO] [SENDER:ALL] Processing special date: dj for Dayanand Navnath Jagdale
+[2025-09-11 04:59:43] [INFO] [SENDER:ALL] Error processing special date ID 12: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 04:59:43] [INFO] [SENDER:ALL] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 04:59:43] [INFO] [SENDER:ALL] Dynamic scheduler processing completed
+[2025-09-11 04:59:43] [INFO] [SENDER:4] Starting dynamic scheduler processing
+[2025-09-11 04:59:43] [INFO] [SENDER:4] Processing one-time scheduled messages
+[2025-09-11 04:59:43] [INFO] [SENDER:4] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 04:59:43] [INFO] [SENDER:4] Processing recurring schedules
+[2025-09-11 04:59:43] [INFO] [SENDER:4] Processing recurring schedule ID: 22 - ss
+[2025-09-11 04:59:43] [INFO] [SENDER:4] Processing recurring schedule ID: 21 - o
+[2025-09-11 04:59:43] [INFO] [SENDER:4] Error processing recurring schedule ID 21: SQLSTATE[22007]: Invalid datetime format: 1292 Incorrect datetime value: '' for column 'next_run_time' at row 1
+[2025-09-11 04:59:43] [INFO] [SENDER:4] Processing recurring schedule ID: 24 - w
+[2025-09-11 04:59:43] [INFO] [SENDER:4] Processing recurring schedule ID: 23 - d
+[2025-09-11 04:59:43] [INFO] [SENDER:4] Recurring schedules completed. Processed: 3, Sent: 0, Failed: 1
+[2025-09-11 04:59:43] [INFO] [SENDER:4] Processing special dates
+[2025-09-11 04:59:43] [INFO] [SENDER:4] Processing special date: dj for Dayanand Navnath Jagdale
+[2025-09-11 04:59:43] [INFO] [SENDER:4] Error processing special date ID 12: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 04:59:43] [INFO] [SENDER:4] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 04:59:43] [INFO] [SENDER:4] Dynamic scheduler processing completed
+[2025-09-11 05:27:10] [INFO] [SENDER:ALL] Starting dynamic scheduler processing
+[2025-09-11 05:27:10] [INFO] [SENDER:ALL] Processing one-time scheduled messages
+[2025-09-11 05:27:10] [INFO] [SENDER:ALL] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 05:27:10] [INFO] [SENDER:ALL] Processing recurring schedules
+[2025-09-11 05:27:10] [INFO] [SENDER:ALL] Processing recurring schedule ID: 21 - o
+[2025-09-11 05:27:10] [INFO] [SENDER:ALL] Error processing recurring schedule ID 21: SQLSTATE[22007]: Invalid datetime format: 1292 Incorrect datetime value: '' for column 'next_run_time' at row 1
+[2025-09-11 05:27:10] [INFO] [SENDER:ALL] Processing recurring schedule ID: 22 - ss
+[2025-09-11 05:27:10] [INFO] [SENDER:ALL] Processing recurring schedule ID: 24 - w
+[2025-09-11 05:27:10] [INFO] [SENDER:ALL] Processing recurring schedule ID: 23 - d
+[2025-09-11 05:27:10] [INFO] [SENDER:ALL] Recurring schedules completed. Processed: 3, Sent: 0, Failed: 1
+[2025-09-11 05:27:10] [INFO] [SENDER:ALL] Processing special dates
+[2025-09-11 05:27:10] [INFO] [SENDER:ALL] Processing special date: dj for Dayanand Navnath Jagdale
+[2025-09-11 05:27:10] [INFO] [SENDER:ALL] Error processing special date ID 12: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 05:27:10] [INFO] [SENDER:ALL] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 05:27:10] [INFO] [SENDER:ALL] Dynamic scheduler processing completed
+[2025-09-11 05:27:10] [INFO] [SENDER:4] Starting dynamic scheduler processing
+[2025-09-11 05:27:10] [INFO] [SENDER:4] Processing one-time scheduled messages
+[2025-09-11 05:27:10] [INFO] [SENDER:4] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 05:27:10] [INFO] [SENDER:4] Processing recurring schedules
+[2025-09-11 05:27:10] [INFO] [SENDER:4] Processing recurring schedule ID: 21 - o
+[2025-09-11 05:27:10] [INFO] [SENDER:4] Error processing recurring schedule ID 21: SQLSTATE[22007]: Invalid datetime format: 1292 Incorrect datetime value: '' for column 'next_run_time' at row 1
+[2025-09-11 05:27:10] [INFO] [SENDER:4] Processing recurring schedule ID: 22 - ss
+[2025-09-11 05:27:10] [INFO] [SENDER:4] Processing recurring schedule ID: 24 - w
+[2025-09-11 05:27:10] [INFO] [SENDER:4] Processing recurring schedule ID: 23 - d
+[2025-09-11 05:27:10] [INFO] [SENDER:4] Recurring schedules completed. Processed: 3, Sent: 0, Failed: 1
+[2025-09-11 05:27:10] [INFO] [SENDER:4] Processing special dates
+[2025-09-11 05:27:10] [INFO] [SENDER:4] Processing special date: dj for Dayanand Navnath Jagdale
+[2025-09-11 05:27:10] [INFO] [SENDER:4] Error processing special date ID 12: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 05:27:10] [INFO] [SENDER:4] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 05:27:10] [INFO] [SENDER:4] Dynamic scheduler processing completed
+[2025-09-11 05:27:17] [INFO] [SENDER:ALL] Starting dynamic scheduler processing
+[2025-09-11 05:27:17] [INFO] [SENDER:ALL] Processing one-time scheduled messages
+[2025-09-11 05:27:17] [INFO] [SENDER:ALL] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 05:27:17] [INFO] [SENDER:ALL] Processing recurring schedules
+[2025-09-11 05:27:17] [INFO] [SENDER:ALL] Processing recurring schedule ID: 21 - o
+[2025-09-11 05:27:17] [INFO] [SENDER:ALL] Error processing recurring schedule ID 21: SQLSTATE[22007]: Invalid datetime format: 1292 Incorrect datetime value: '' for column 'next_run_time' at row 1
+[2025-09-11 05:27:17] [INFO] [SENDER:ALL] Processing recurring schedule ID: 22 - ss
+[2025-09-11 05:27:17] [INFO] [SENDER:ALL] Processing recurring schedule ID: 24 - w
+[2025-09-11 05:27:17] [INFO] [SENDER:ALL] Processing recurring schedule ID: 23 - d
+[2025-09-11 05:27:17] [INFO] [SENDER:ALL] Recurring schedules completed. Processed: 3, Sent: 0, Failed: 1
+[2025-09-11 05:27:17] [INFO] [SENDER:ALL] Processing special dates
+[2025-09-11 05:27:17] [INFO] [SENDER:ALL] Processing special date: dj for Dayanand Navnath Jagdale
+[2025-09-11 05:27:17] [INFO] [SENDER:ALL] Error processing special date ID 12: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 05:27:17] [INFO] [SENDER:ALL] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 05:27:17] [INFO] [SENDER:ALL] Dynamic scheduler processing completed
+[2025-09-11 05:27:17] [INFO] [SENDER:4] Starting dynamic scheduler processing
+[2025-09-11 05:27:17] [INFO] [SENDER:4] Processing one-time scheduled messages
+[2025-09-11 05:27:17] [INFO] [SENDER:4] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 05:27:17] [INFO] [SENDER:4] Processing recurring schedules
+[2025-09-11 05:27:17] [INFO] [SENDER:4] Processing recurring schedule ID: 21 - o
+[2025-09-11 05:27:18] [INFO] [SENDER:4] Error processing recurring schedule ID 21: SQLSTATE[22007]: Invalid datetime format: 1292 Incorrect datetime value: '' for column 'next_run_time' at row 1
+[2025-09-11 05:27:18] [INFO] [SENDER:4] Processing recurring schedule ID: 22 - ss
+[2025-09-11 05:27:18] [INFO] [SENDER:4] Processing recurring schedule ID: 24 - w
+[2025-09-11 05:27:18] [INFO] [SENDER:4] Processing recurring schedule ID: 23 - d
+[2025-09-11 05:27:18] [INFO] [SENDER:4] Recurring schedules completed. Processed: 3, Sent: 0, Failed: 1
+[2025-09-11 05:27:18] [INFO] [SENDER:4] Processing special dates
+[2025-09-11 05:27:18] [INFO] [SENDER:4] Processing special date: dj for Dayanand Navnath Jagdale
+[2025-09-11 05:27:18] [INFO] [SENDER:4] Error processing special date ID 12: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 05:27:18] [INFO] [SENDER:4] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 05:27:18] [INFO] [SENDER:4] Dynamic scheduler processing completed
+[2025-09-11 05:30:34] [INFO] [SENDER:ALL] Starting dynamic scheduler processing
+[2025-09-11 05:30:34] [INFO] [SENDER:ALL] Processing one-time scheduled messages
+[2025-09-11 05:30:34] [INFO] [SENDER:ALL] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 05:30:34] [INFO] [SENDER:ALL] Processing recurring schedules
+[2025-09-11 05:30:34] [INFO] [SENDER:ALL] Processing recurring schedule ID: 21 - o
+[2025-09-11 05:30:34] [INFO] [SENDER:ALL] Error processing recurring schedule ID 21: SQLSTATE[22007]: Invalid datetime format: 1292 Incorrect datetime value: '' for column 'next_run_time' at row 1
+[2025-09-11 05:30:34] [INFO] [SENDER:ALL] Processing recurring schedule ID: 22 - ss
+[2025-09-11 05:30:34] [INFO] [SENDER:ALL] Processing recurring schedule ID: 24 - w
+[2025-09-11 05:30:34] [INFO] [SENDER:ALL] Processing recurring schedule ID: 23 - d
+[2025-09-11 05:30:34] [INFO] [SENDER:ALL] Recurring schedules completed. Processed: 3, Sent: 0, Failed: 1
+[2025-09-11 05:30:34] [INFO] [SENDER:ALL] Processing special dates
+[2025-09-11 05:30:34] [INFO] [SENDER:ALL] Processing special date: dj for Dayanand Navnath Jagdale
+[2025-09-11 05:30:34] [INFO] [SENDER:ALL] Error processing special date ID 12: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 05:30:34] [INFO] [SENDER:ALL] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 05:30:34] [INFO] [SENDER:ALL] Dynamic scheduler processing completed
+[2025-09-11 05:30:54] [INFO] [SENDER:ALL] Starting dynamic scheduler processing
+[2025-09-11 05:30:54] [INFO] [SENDER:ALL] Processing one-time scheduled messages
+[2025-09-11 05:30:54] [INFO] [SENDER:ALL] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 05:30:54] [INFO] [SENDER:ALL] Processing recurring schedules
+[2025-09-11 05:30:54] [INFO] [SENDER:ALL] Processing recurring schedule ID: 21 - o
+[2025-09-11 05:30:54] [INFO] [SENDER:ALL] Error processing recurring schedule ID 21: SQLSTATE[22007]: Invalid datetime format: 1292 Incorrect datetime value: '' for column 'next_run_time' at row 1
+[2025-09-11 05:30:54] [INFO] [SENDER:ALL] Processing recurring schedule ID: 22 - ss
+[2025-09-11 05:30:54] [INFO] [SENDER:ALL] Processing recurring schedule ID: 24 - w
+[2025-09-11 05:30:54] [INFO] [SENDER:ALL] Processing recurring schedule ID: 23 - d
+[2025-09-11 05:30:55] [INFO] [SENDER:ALL] Recurring schedules completed. Processed: 3, Sent: 0, Failed: 1
+[2025-09-11 05:30:55] [INFO] [SENDER:ALL] Processing special dates
+[2025-09-11 05:30:55] [INFO] [SENDER:ALL] Processing special date: dj for Dayanand Navnath Jagdale
+[2025-09-11 05:30:55] [INFO] [SENDER:ALL] Error processing special date ID 12: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 05:30:55] [INFO] [SENDER:ALL] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 05:30:55] [INFO] [SENDER:ALL] Dynamic scheduler processing completed
+[2025-09-11 05:47:28] [INFO] [SENDER:ALL] Starting dynamic scheduler processing
+[2025-09-11 05:47:28] [INFO] [SENDER:ALL] Processing one-time scheduled messages
+[2025-09-11 05:47:28] [INFO] [SENDER:ALL] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 05:47:28] [INFO] [SENDER:ALL] Processing recurring schedules
+[2025-09-11 05:47:28] [INFO] [SENDER:ALL] Processing recurring schedule ID: 21 - o
+[2025-09-11 05:47:28] [INFO] [SENDER:ALL] Error processing recurring schedule ID 21: SQLSTATE[22007]: Invalid datetime format: 1292 Incorrect datetime value: '' for column 'next_run_time' at row 1
+[2025-09-11 05:47:28] [INFO] [SENDER:ALL] Processing recurring schedule ID: 22 - ss
+[2025-09-11 05:47:28] [INFO] [SENDER:ALL] Processing recurring schedule ID: 24 - w
+[2025-09-11 05:47:28] [INFO] [SENDER:ALL] Processing recurring schedule ID: 23 - d
+[2025-09-11 05:47:29] [INFO] [SENDER:ALL] Recurring schedules completed. Processed: 3, Sent: 0, Failed: 1
+[2025-09-11 05:47:29] [INFO] [SENDER:ALL] Processing special dates
+[2025-09-11 05:47:29] [INFO] [SENDER:ALL] Processing special date: dj for Dayanand Navnath Jagdale
+[2025-09-11 05:47:29] [INFO] [SENDER:ALL] Error processing special date ID 12: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 05:47:29] [INFO] [SENDER:ALL] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 05:47:29] [INFO] [SENDER:ALL] Dynamic scheduler processing completed
+[2025-09-11 05:47:34] [INFO] [SENDER:ALL] Starting dynamic scheduler processing
+[2025-09-11 05:47:34] [INFO] [SENDER:ALL] Processing one-time scheduled messages
+[2025-09-11 05:47:34] [INFO] [SENDER:ALL] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 05:47:34] [INFO] [SENDER:ALL] Processing recurring schedules
+[2025-09-11 05:47:34] [INFO] [SENDER:ALL] Processing recurring schedule ID: 21 - o
+[2025-09-11 05:47:34] [INFO] [SENDER:ALL] Error processing recurring schedule ID 21: SQLSTATE[22007]: Invalid datetime format: 1292 Incorrect datetime value: '' for column 'next_run_time' at row 1
+[2025-09-11 05:47:34] [INFO] [SENDER:ALL] Processing recurring schedule ID: 22 - ss
+[2025-09-11 05:47:34] [INFO] [SENDER:ALL] Processing recurring schedule ID: 24 - w
+[2025-09-11 05:47:34] [INFO] [SENDER:ALL] Processing recurring schedule ID: 23 - d
+[2025-09-11 05:47:34] [INFO] [SENDER:ALL] Recurring schedules completed. Processed: 3, Sent: 0, Failed: 1
+[2025-09-11 05:47:34] [INFO] [SENDER:ALL] Processing special dates
+[2025-09-11 05:47:34] [INFO] [SENDER:ALL] Processing special date: dj for Dayanand Navnath Jagdale
+[2025-09-11 05:47:34] [INFO] [SENDER:ALL] Error processing special date ID 12: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 05:47:34] [INFO] [SENDER:ALL] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 05:47:34] [INFO] [SENDER:ALL] Dynamic scheduler processing completed
+[2025-09-11 05:47:42] [INFO] [SENDER:ALL] Starting dynamic scheduler processing
+[2025-09-11 05:47:42] [INFO] [SENDER:ALL] Processing one-time scheduled messages
+[2025-09-11 05:47:42] [INFO] [SENDER:ALL] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 05:47:42] [INFO] [SENDER:ALL] Processing recurring schedules
+[2025-09-11 05:47:42] [INFO] [SENDER:ALL] Processing recurring schedule ID: 21 - o
+[2025-09-11 05:47:42] [INFO] [SENDER:ALL] Error processing recurring schedule ID 21: SQLSTATE[22007]: Invalid datetime format: 1292 Incorrect datetime value: '' for column 'next_run_time' at row 1
+[2025-09-11 05:47:42] [INFO] [SENDER:ALL] Processing recurring schedule ID: 22 - ss
+[2025-09-11 05:47:42] [INFO] [SENDER:ALL] Processing recurring schedule ID: 24 - w
+[2025-09-11 05:47:42] [INFO] [SENDER:ALL] Processing recurring schedule ID: 23 - d
+[2025-09-11 05:47:42] [INFO] [SENDER:ALL] Recurring schedules completed. Processed: 3, Sent: 0, Failed: 1
+[2025-09-11 05:47:42] [INFO] [SENDER:ALL] Processing special dates
+[2025-09-11 05:47:42] [INFO] [SENDER:ALL] Processing special date: dj for Dayanand Navnath Jagdale
+[2025-09-11 05:47:42] [INFO] [SENDER:ALL] Error processing special date ID 12: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 05:47:42] [INFO] [SENDER:ALL] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 05:47:42] [INFO] [SENDER:ALL] Dynamic scheduler processing completed
+[2025-09-11 05:47:55] [INFO] [SENDER:ALL] Starting dynamic scheduler processing
+[2025-09-11 05:47:55] [INFO] [SENDER:ALL] Processing one-time scheduled messages
+[2025-09-11 05:47:55] [INFO] [SENDER:ALL] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 05:47:55] [INFO] [SENDER:ALL] Processing recurring schedules
+[2025-09-11 05:47:55] [INFO] [SENDER:ALL] Processing recurring schedule ID: 21 - o
+[2025-09-11 05:47:56] [INFO] [SENDER:ALL] Error processing recurring schedule ID 21: SQLSTATE[22007]: Invalid datetime format: 1292 Incorrect datetime value: '' for column 'next_run_time' at row 1
+[2025-09-11 05:47:56] [INFO] [SENDER:ALL] Processing recurring schedule ID: 22 - ss
+[2025-09-11 05:47:56] [INFO] [SENDER:ALL] Processing recurring schedule ID: 24 - w
+[2025-09-11 05:47:56] [INFO] [SENDER:ALL] Processing recurring schedule ID: 23 - d
+[2025-09-11 05:47:56] [INFO] [SENDER:ALL] Recurring schedules completed. Processed: 3, Sent: 0, Failed: 1
+[2025-09-11 05:47:56] [INFO] [SENDER:ALL] Processing special dates
+[2025-09-11 05:47:56] [INFO] [SENDER:ALL] Processing special date: dj for Dayanand Navnath Jagdale
+[2025-09-11 05:47:56] [INFO] [SENDER:ALL] Error processing special date ID 12: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 05:47:56] [INFO] [SENDER:ALL] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 05:47:56] [INFO] [SENDER:ALL] Dynamic scheduler processing completed
+[2025-09-11 05:48:00] [INFO] [SENDER:ALL] Starting dynamic scheduler processing
+[2025-09-11 05:48:00] [INFO] [SENDER:ALL] Processing one-time scheduled messages
+[2025-09-11 05:48:00] [INFO] [SENDER:ALL] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 05:48:00] [INFO] [SENDER:ALL] Processing recurring schedules
+[2025-09-11 05:48:00] [INFO] [SENDER:ALL] Processing recurring schedule ID: 21 - o
+[2025-09-11 05:48:00] [INFO] [SENDER:ALL] Error processing recurring schedule ID 21: SQLSTATE[22007]: Invalid datetime format: 1292 Incorrect datetime value: '' for column 'next_run_time' at row 1
+[2025-09-11 05:48:00] [INFO] [SENDER:ALL] Processing recurring schedule ID: 22 - ss
+[2025-09-11 05:48:00] [INFO] [SENDER:ALL] Processing recurring schedule ID: 24 - w
+[2025-09-11 05:48:00] [INFO] [SENDER:ALL] Processing recurring schedule ID: 23 - d
+[2025-09-11 05:48:00] [INFO] [SENDER:ALL] Recurring schedules completed. Processed: 3, Sent: 0, Failed: 1
+[2025-09-11 05:48:00] [INFO] [SENDER:ALL] Processing special dates
+[2025-09-11 05:48:00] [INFO] [SENDER:ALL] Processing special date: dj for Dayanand Navnath Jagdale
+[2025-09-11 05:48:00] [INFO] [SENDER:ALL] Error processing special date ID 12: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 05:48:00] [INFO] [SENDER:ALL] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 05:48:00] [INFO] [SENDER:ALL] Dynamic scheduler processing completed
+[2025-09-11 05:50:09] [INFO] [SENDER:ALL] Starting dynamic scheduler processing
+[2025-09-11 05:50:09] [INFO] [SENDER:ALL] Processing one-time scheduled messages
+[2025-09-11 05:50:09] [INFO] [SENDER:ALL] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 05:50:09] [INFO] [SENDER:ALL] Processing recurring schedules
+[2025-09-11 05:50:09] [INFO] [SENDER:ALL] Processing recurring schedule ID: 21 - o
+[2025-09-11 05:50:10] [INFO] [SENDER:ALL] Error processing recurring schedule ID 21: SQLSTATE[22007]: Invalid datetime format: 1292 Incorrect datetime value: '' for column 'next_run_time' at row 1
+[2025-09-11 05:50:10] [INFO] [SENDER:ALL] Processing recurring schedule ID: 22 - ss
+[2025-09-11 05:50:10] [INFO] [SENDER:ALL] Processing recurring schedule ID: 24 - w
+[2025-09-11 05:50:10] [INFO] [SENDER:ALL] Processing recurring schedule ID: 23 - d
+[2025-09-11 05:50:10] [INFO] [SENDER:ALL] Recurring schedules completed. Processed: 3, Sent: 0, Failed: 1
+[2025-09-11 05:50:10] [INFO] [SENDER:ALL] Processing special dates
+[2025-09-11 05:50:10] [INFO] [SENDER:ALL] Processing special date: dj for Dayanand Navnath Jagdale
+[2025-09-11 05:50:10] [INFO] [SENDER:ALL] Error processing special date ID 12: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 05:50:10] [INFO] [SENDER:ALL] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 05:50:10] [INFO] [SENDER:ALL] Dynamic scheduler processing completed
+[2025-09-11 05:50:49] [INFO] [SENDER:ALL] Starting dynamic scheduler processing
+[2025-09-11 05:50:49] [INFO] [SENDER:ALL] Processing one-time scheduled messages
+[2025-09-11 05:50:49] [INFO] [SENDER:ALL] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 05:50:49] [INFO] [SENDER:ALL] Processing recurring schedules
+[2025-09-11 05:50:49] [INFO] [SENDER:ALL] Processing recurring schedule ID: 21 - o
+[2025-09-11 05:50:49] [INFO] [SENDER:ALL] Error processing recurring schedule ID 21: SQLSTATE[22007]: Invalid datetime format: 1292 Incorrect datetime value: '' for column 'next_run_time' at row 1
+[2025-09-11 05:50:49] [INFO] [SENDER:ALL] Processing recurring schedule ID: 22 - ss
+[2025-09-11 05:50:49] [INFO] [SENDER:ALL] Processing recurring schedule ID: 24 - w
+[2025-09-11 05:50:49] [INFO] [SENDER:ALL] Processing recurring schedule ID: 23 - d
+[2025-09-11 05:50:49] [INFO] [SENDER:ALL] Recurring schedules completed. Processed: 3, Sent: 0, Failed: 1
+[2025-09-11 05:50:49] [INFO] [SENDER:ALL] Processing special dates
+[2025-09-11 05:50:49] [INFO] [SENDER:ALL] Processing special date: dj for Dayanand Navnath Jagdale
+[2025-09-11 05:50:49] [INFO] [SENDER:ALL] Error processing special date ID 12: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 05:50:49] [INFO] [SENDER:ALL] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 05:50:49] [INFO] [SENDER:ALL] Dynamic scheduler processing completed
+[2025-09-11 05:53:29] [INFO] [SENDER:ALL] Starting dynamic scheduler processing
+[2025-09-11 05:53:29] [INFO] [SENDER:ALL] Processing one-time scheduled messages
+[2025-09-11 05:53:29] [INFO] [SENDER:ALL] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 05:53:29] [INFO] [SENDER:ALL] Processing recurring schedules
+[2025-09-11 05:53:29] [INFO] [SENDER:ALL] Processing recurring schedule ID: 21 - o
+[2025-09-11 05:53:29] [INFO] [SENDER:ALL] Error processing recurring schedule ID 21: SQLSTATE[22007]: Invalid datetime format: 1292 Incorrect datetime value: '' for column 'next_run_time' at row 1
+[2025-09-11 05:53:29] [INFO] [SENDER:ALL] Processing recurring schedule ID: 22 - ss
+[2025-09-11 05:53:29] [INFO] [SENDER:ALL] Processing recurring schedule ID: 24 - w
+[2025-09-11 05:53:29] [INFO] [SENDER:ALL] Processing recurring schedule ID: 23 - d
+[2025-09-11 05:53:29] [INFO] [SENDER:ALL] Recurring schedules completed. Processed: 3, Sent: 0, Failed: 1
+[2025-09-11 05:53:29] [INFO] [SENDER:ALL] Processing special dates
+[2025-09-11 05:53:29] [INFO] [SENDER:ALL] Processing special date: dj for Dayanand Navnath Jagdale
+[2025-09-11 05:53:29] [INFO] [SENDER:ALL] Error processing special date ID 12: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 05:53:29] [INFO] [SENDER:ALL] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 05:53:29] [INFO] [SENDER:ALL] Dynamic scheduler processing completed
+[2025-09-11 05:53:40] [INFO] [SENDER:ALL] Starting dynamic scheduler processing
+[2025-09-11 05:53:40] [INFO] [SENDER:ALL] Processing one-time scheduled messages
+[2025-09-11 05:53:40] [INFO] [SENDER:ALL] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 05:53:40] [INFO] [SENDER:ALL] Processing recurring schedules
+[2025-09-11 05:53:40] [INFO] [SENDER:ALL] Processing recurring schedule ID: 21 - o
+[2025-09-11 05:53:40] [INFO] [SENDER:ALL] Error processing recurring schedule ID 21: SQLSTATE[22007]: Invalid datetime format: 1292 Incorrect datetime value: '' for column 'next_run_time' at row 1
+[2025-09-11 05:53:40] [INFO] [SENDER:ALL] Processing recurring schedule ID: 22 - ss
+[2025-09-11 05:53:40] [INFO] [SENDER:ALL] Processing recurring schedule ID: 24 - w
+[2025-09-11 05:53:40] [INFO] [SENDER:ALL] Processing recurring schedule ID: 23 - d
+[2025-09-11 05:53:40] [INFO] [SENDER:ALL] Recurring schedules completed. Processed: 3, Sent: 0, Failed: 1
+[2025-09-11 05:53:40] [INFO] [SENDER:ALL] Processing special dates
+[2025-09-11 05:53:40] [INFO] [SENDER:ALL] Processing special date: dj for Dayanand Navnath Jagdale
+[2025-09-11 05:53:40] [INFO] [SENDER:ALL] Error processing special date ID 12: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 05:53:40] [INFO] [SENDER:ALL] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 05:53:40] [INFO] [SENDER:ALL] Dynamic scheduler processing completed
+[2025-09-11 06:01:52] [INFO] [SENDER:ALL] Starting dynamic scheduler processing
+[2025-09-11 06:01:52] [INFO] [SENDER:ALL] Processing one-time scheduled messages
+[2025-09-11 06:01:52] [INFO] [SENDER:ALL] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 06:01:52] [INFO] [SENDER:ALL] Processing recurring schedules
+[2025-09-11 06:01:52] [INFO] [SENDER:ALL] Processing recurring schedule ID: 21 - o
+[2025-09-11 06:01:52] [INFO] [SENDER:ALL] Error processing recurring schedule ID 21: SQLSTATE[22007]: Invalid datetime format: 1292 Incorrect datetime value: '' for column 'next_run_time' at row 1
+[2025-09-11 06:01:52] [INFO] [SENDER:ALL] Processing recurring schedule ID: 22 - ss
+[2025-09-11 06:01:52] [INFO] [SENDER:ALL] Processing recurring schedule ID: 24 - w
+[2025-09-11 06:01:52] [INFO] [SENDER:ALL] Processing recurring schedule ID: 23 - d
+[2025-09-11 06:01:52] [INFO] [SENDER:ALL] Recurring schedules completed. Processed: 3, Sent: 0, Failed: 1
+[2025-09-11 06:01:52] [INFO] [SENDER:ALL] Processing special dates
+[2025-09-11 06:01:52] [INFO] [SENDER:ALL] Processing special date: dj for Dayanand Navnath Jagdale
+[2025-09-11 06:01:52] [INFO] [SENDER:ALL] Error processing special date ID 12: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 06:01:52] [INFO] [SENDER:ALL] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 06:01:52] [INFO] [SENDER:ALL] Dynamic scheduler processing completed
+[2025-09-11 06:06:35] [INFO] [SENDER:ALL] Starting dynamic scheduler processing
+[2025-09-11 06:06:35] [INFO] [SENDER:ALL] Processing one-time scheduled messages
+[2025-09-11 06:06:35] [INFO] [SENDER:ALL] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 06:06:35] [INFO] [SENDER:ALL] Processing recurring schedules
+[2025-09-11 06:06:35] [INFO] [SENDER:ALL] Processing recurring schedule ID: 21 - o
+[2025-09-11 06:06:35] [INFO] [SENDER:ALL] Error processing recurring schedule ID 21: SQLSTATE[22007]: Invalid datetime format: 1292 Incorrect datetime value: '' for column 'next_run_time' at row 1
+[2025-09-11 06:06:35] [INFO] [SENDER:ALL] Processing recurring schedule ID: 22 - ss
+[2025-09-11 06:06:35] [INFO] [SENDER:ALL] Processing recurring schedule ID: 24 - w
+[2025-09-11 06:06:35] [INFO] [SENDER:ALL] Processing recurring schedule ID: 23 - d
+[2025-09-11 06:06:35] [INFO] [SENDER:ALL] Recurring schedules completed. Processed: 3, Sent: 0, Failed: 1
+[2025-09-11 06:06:35] [INFO] [SENDER:ALL] Processing special dates
+[2025-09-11 06:06:35] [INFO] [SENDER:ALL] Processing special date: dj for Dayanand Navnath Jagdale
+[2025-09-11 06:06:35] [INFO] [SENDER:ALL] Error processing special date ID 12: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 06:06:35] [INFO] [SENDER:ALL] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 06:06:35] [INFO] [SENDER:ALL] Dynamic scheduler processing completed
+[2025-09-11 06:07:08] [INFO] [SENDER:ALL] Starting dynamic scheduler processing
+[2025-09-11 06:07:08] [INFO] [SENDER:ALL] Processing one-time scheduled messages
+[2025-09-11 06:07:08] [INFO] [SENDER:ALL] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 06:07:08] [INFO] [SENDER:ALL] Processing recurring schedules
+[2025-09-11 06:07:08] [INFO] [SENDER:ALL] Processing recurring schedule ID: 21 - o
+[2025-09-11 06:07:08] [INFO] [SENDER:ALL] Error processing recurring schedule ID 21: SQLSTATE[22007]: Invalid datetime format: 1292 Incorrect datetime value: '' for column 'next_run_time' at row 1
+[2025-09-11 06:07:08] [INFO] [SENDER:ALL] Processing recurring schedule ID: 22 - ss
+[2025-09-11 06:07:08] [INFO] [SENDER:ALL] Processing recurring schedule ID: 24 - w
+[2025-09-11 06:07:08] [INFO] [SENDER:ALL] Processing recurring schedule ID: 23 - d
+[2025-09-11 06:07:08] [INFO] [SENDER:ALL] Recurring schedules completed. Processed: 3, Sent: 0, Failed: 1
+[2025-09-11 06:07:08] [INFO] [SENDER:ALL] Processing special dates
+[2025-09-11 06:07:08] [INFO] [SENDER:ALL] Processing special date: dj for Dayanand Navnath Jagdale
+[2025-09-11 06:07:08] [INFO] [SENDER:ALL] Error processing special date ID 12: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 06:07:08] [INFO] [SENDER:ALL] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 06:07:08] [INFO] [SENDER:ALL] Dynamic scheduler processing completed
+[2025-09-11 06:07:38] [INFO] [SENDER:0] Starting dynamic scheduler processing
+[2025-09-11 06:07:38] [INFO] [SENDER:0] Processing one-time scheduled messages
+[2025-09-11 06:07:38] [INFO] [SENDER:0] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 06:07:38] [INFO] [SENDER:0] Processing recurring schedules
+[2025-09-11 06:07:38] [INFO] [SENDER:0] Processing recurring schedule ID: 21 - o
+[2025-09-11 06:07:38] [INFO] [SENDER:0] Error processing recurring schedule ID 21: SQLSTATE[22007]: Invalid datetime format: 1292 Incorrect datetime value: '' for column 'next_run_time' at row 1
+[2025-09-11 06:07:38] [INFO] [SENDER:0] Processing recurring schedule ID: 22 - ss
+[2025-09-11 06:07:38] [INFO] [SENDER:0] Processing recurring schedule ID: 24 - w
+[2025-09-11 06:07:39] [INFO] [SENDER:0] Processing recurring schedule ID: 23 - d
+[2025-09-11 06:07:39] [INFO] [SENDER:0] Recurring schedules completed. Processed: 3, Sent: 0, Failed: 1
+[2025-09-11 06:07:39] [INFO] [SENDER:0] Processing special dates
+[2025-09-11 06:07:39] [INFO] [SENDER:0] Processing special date: dj for Dayanand Navnath Jagdale
+[2025-09-11 06:07:39] [INFO] [SENDER:0] Error processing special date ID 12: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 06:07:39] [INFO] [SENDER:0] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 06:07:39] [INFO] [SENDER:0] Dynamic scheduler processing completed
+[2025-09-11 06:07:39] [INFO] [SENDER:0] Starting scheduled message processing
+[2025-09-11 06:07:39] [INFO] [SENDER:0] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 06:08:02] [INFO] [SENDER:0] Starting dynamic scheduler processing
+[2025-09-11 06:08:02] [INFO] [SENDER:0] Processing one-time scheduled messages
+[2025-09-11 06:08:02] [INFO] [SENDER:0] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 06:08:02] [INFO] [SENDER:0] Processing recurring schedules
+[2025-09-11 06:08:02] [INFO] [SENDER:0] Processing recurring schedule ID: 21 - o
+[2025-09-11 06:08:02] [INFO] [SENDER:0] Error processing recurring schedule ID 21: SQLSTATE[22007]: Invalid datetime format: 1292 Incorrect datetime value: '' for column 'next_run_time' at row 1
+[2025-09-11 06:08:02] [INFO] [SENDER:0] Processing recurring schedule ID: 22 - ss
+[2025-09-11 06:08:02] [INFO] [SENDER:0] Processing recurring schedule ID: 24 - w
+[2025-09-11 06:08:02] [INFO] [SENDER:0] Processing recurring schedule ID: 23 - d
+[2025-09-11 06:08:02] [INFO] [SENDER:0] Recurring schedules completed. Processed: 3, Sent: 0, Failed: 1
+[2025-09-11 06:08:02] [INFO] [SENDER:0] Processing special dates
+[2025-09-11 06:08:02] [INFO] [SENDER:0] Processing special date: dj for Dayanand Navnath Jagdale
+[2025-09-11 06:08:02] [INFO] [SENDER:0] Error processing special date ID 12: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 06:08:02] [INFO] [SENDER:0] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 06:08:02] [INFO] [SENDER:0] Dynamic scheduler processing completed
+[2025-09-11 06:08:02] [INFO] [SENDER:0] Starting scheduled message processing
+[2025-09-11 06:08:02] [INFO] [SENDER:0] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 06:15:00] [INFO] [SENDER:0] Starting dynamic scheduler processing
+[2025-09-11 06:15:00] [INFO] [SENDER:0] Processing one-time scheduled messages
+[2025-09-11 06:15:00] [INFO] [SENDER:0] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 06:15:00] [INFO] [SENDER:0] Processing recurring schedules
+[2025-09-11 06:15:00] [INFO] [SENDER:0] Processing recurring schedule ID: 21 - o
+[2025-09-11 06:15:00] [INFO] [SENDER:0] Error processing recurring schedule ID 21: SQLSTATE[22007]: Invalid datetime format: 1292 Incorrect datetime value: '' for column 'next_run_time' at row 1
+[2025-09-11 06:15:00] [INFO] [SENDER:0] Processing recurring schedule ID: 22 - ss
+[2025-09-11 06:15:00] [INFO] [SENDER:0] Processing recurring schedule ID: 24 - w
+[2025-09-11 06:15:01] [INFO] [SENDER:0] Processing recurring schedule ID: 23 - d
+[2025-09-11 06:15:01] [INFO] [SENDER:0] Recurring schedules completed. Processed: 3, Sent: 0, Failed: 1
+[2025-09-11 06:15:01] [INFO] [SENDER:0] Processing special dates
+[2025-09-11 06:15:01] [INFO] [SENDER:0] Processing special date: dj for Dayanand Navnath Jagdale
+[2025-09-11 06:15:01] [INFO] [SENDER:0] Error processing special date ID 12: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 06:15:01] [INFO] [SENDER:0] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 06:15:01] [INFO] [SENDER:0] Dynamic scheduler processing completed
+[2025-09-11 06:15:01] [INFO] [SENDER:0] Starting scheduled message processing
+[2025-09-11 06:15:01] [INFO] [SENDER:0] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 06:15:51] [INFO] [SENDER:0] Starting dynamic scheduler processing
+[2025-09-11 06:15:51] [INFO] [SENDER:0] Processing one-time scheduled messages
+[2025-09-11 06:15:51] [INFO] [SENDER:0] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 06:15:51] [INFO] [SENDER:0] Processing recurring schedules
+[2025-09-11 06:15:51] [INFO] [SENDER:0] Processing recurring schedule ID: 21 - o
+[2025-09-11 06:15:51] [INFO] [SENDER:0] Error processing recurring schedule ID 21: SQLSTATE[22007]: Invalid datetime format: 1292 Incorrect datetime value: '' for column 'next_run_time' at row 1
+[2025-09-11 06:15:51] [INFO] [SENDER:0] Processing recurring schedule ID: 22 - ss
+[2025-09-11 06:15:51] [INFO] [SENDER:0] Processing recurring schedule ID: 24 - w
+[2025-09-11 06:15:52] [INFO] [SENDER:0] Processing recurring schedule ID: 23 - d
+[2025-09-11 06:15:52] [INFO] [SENDER:0] Recurring schedules completed. Processed: 3, Sent: 0, Failed: 1
+[2025-09-11 06:15:52] [INFO] [SENDER:0] Processing special dates
+[2025-09-11 06:15:52] [INFO] [SENDER:0] Processing special date: dj for Dayanand Navnath Jagdale
+[2025-09-11 06:15:52] [INFO] [SENDER:0] Error processing special date ID 12: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 06:15:52] [INFO] [SENDER:0] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 06:15:52] [INFO] [SENDER:0] Dynamic scheduler processing completed
+[2025-09-11 06:15:52] [INFO] [SENDER:0] Starting scheduled message processing
+[2025-09-11 06:15:52] [INFO] [SENDER:0] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:14:01] [INFO] [SENDER:0] Starting dynamic scheduler processing
+[2025-09-11 07:14:01] [INFO] [SENDER:0] Processing one-time scheduled messages
+[2025-09-11 07:14:01] [INFO] [SENDER:0] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:14:01] [INFO] [SENDER:0] Processing recurring schedules
+[2025-09-11 07:14:01] [INFO] [SENDER:0] Processing recurring schedule ID: 21 - o
+[2025-09-11 07:14:01] [INFO] [SENDER:0] Error processing recurring schedule ID 21: SQLSTATE[22007]: Invalid datetime format: 1292 Incorrect datetime value: '' for column 'next_run_time' at row 1
+[2025-09-11 07:14:01] [INFO] [SENDER:0] Processing recurring schedule ID: 22 - ss
+[2025-09-11 07:14:01] [INFO] [SENDER:0] Processing recurring schedule ID: 24 - w
+[2025-09-11 07:14:01] [INFO] [SENDER:0] Processing recurring schedule ID: 23 - d
+[2025-09-11 07:14:01] [INFO] [SENDER:0] Recurring schedules completed. Processed: 3, Sent: 0, Failed: 1
+[2025-09-11 07:14:01] [INFO] [SENDER:0] Processing special dates
+[2025-09-11 07:14:01] [INFO] [SENDER:0] Processing special date: dj for Dayanand Navnath Jagdale
+[2025-09-11 07:14:01] [INFO] [SENDER:0] Error processing special date ID 12: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 07:14:01] [INFO] [SENDER:0] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 07:14:01] [INFO] [SENDER:0] Dynamic scheduler processing completed
+[2025-09-11 07:14:01] [INFO] [SENDER:0] Starting scheduled message processing
+[2025-09-11 07:14:01] [INFO] [SENDER:0] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:18:28] [INFO] [SENDER:ALL] Starting dynamic scheduler processing
+[2025-09-11 07:18:28] [INFO] [SENDER:ALL] Processing one-time scheduled messages
+[2025-09-11 07:18:28] [INFO] [SENDER:ALL] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:18:28] [INFO] [SENDER:ALL] Processing recurring schedules
+[2025-09-11 07:18:28] [INFO] [SENDER:ALL] Processing recurring schedule ID: 23 - dj
+[2025-09-11 07:18:28] [INFO] [SENDER:ALL] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 07:18:28] [INFO] [SENDER:ALL] Processing special dates
+[2025-09-11 07:18:28] [INFO] [SENDER:ALL] Special dates completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:18:28] [INFO] [SENDER:ALL] Dynamic scheduler processing completed
+[2025-09-11 07:18:38] [INFO] [SENDER:ALL] Starting dynamic scheduler processing
+[2025-09-11 07:18:38] [INFO] [SENDER:ALL] Processing one-time scheduled messages
+[2025-09-11 07:18:38] [INFO] [SENDER:ALL] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:18:38] [INFO] [SENDER:ALL] Processing recurring schedules
+[2025-09-11 07:18:38] [INFO] [SENDER:ALL] Processing recurring schedule ID: 23 - dj
+[2025-09-11 07:18:38] [INFO] [SENDER:ALL] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 07:18:38] [INFO] [SENDER:ALL] Processing special dates
+[2025-09-11 07:18:38] [INFO] [SENDER:ALL] Special dates completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:18:38] [INFO] [SENDER:ALL] Dynamic scheduler processing completed
+[2025-09-11 07:18:46] [INFO] [SENDER:ALL] Starting dynamic scheduler processing
+[2025-09-11 07:18:46] [INFO] [SENDER:ALL] Processing one-time scheduled messages
+[2025-09-11 07:18:46] [INFO] [SENDER:ALL] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:18:46] [INFO] [SENDER:ALL] Processing recurring schedules
+[2025-09-11 07:18:46] [INFO] [SENDER:ALL] Processing recurring schedule ID: 23 - dj
+[2025-09-11 07:18:46] [INFO] [SENDER:ALL] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 07:18:46] [INFO] [SENDER:ALL] Processing special dates
+[2025-09-11 07:18:46] [INFO] [SENDER:ALL] Special dates completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:18:46] [INFO] [SENDER:ALL] Dynamic scheduler processing completed
+[2025-09-11 07:20:29] [INFO] [SENDER:ALL] Starting dynamic scheduler processing
+[2025-09-11 07:20:29] [INFO] [SENDER:ALL] Processing one-time scheduled messages
+[2025-09-11 07:20:29] [INFO] [SENDER:ALL] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:20:29] [INFO] [SENDER:ALL] Processing recurring schedules
+[2025-09-11 07:20:29] [INFO] [SENDER:ALL] Processing recurring schedule ID: 23 - dj
+[2025-09-11 07:20:30] [INFO] [SENDER:ALL] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 07:20:30] [INFO] [SENDER:ALL] Processing special dates
+[2025-09-11 07:20:30] [INFO] [SENDER:ALL] Processing special date: Diwali  for mohsin
+[2025-09-11 07:20:30] [INFO] [SENDER:ALL] Error processing special date ID 13: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 07:20:30] [INFO] [SENDER:ALL] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 07:20:30] [INFO] [SENDER:ALL] Dynamic scheduler processing completed
+[2025-09-11 07:21:21] [INFO] [SENDER:ALL] Starting dynamic scheduler processing
+[2025-09-11 07:21:21] [INFO] [SENDER:ALL] Processing one-time scheduled messages
+[2025-09-11 07:21:21] [INFO] [SENDER:ALL] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:21:21] [INFO] [SENDER:ALL] Processing recurring schedules
+[2025-09-11 07:21:21] [INFO] [SENDER:ALL] Processing recurring schedule ID: 23 - dj
+[2025-09-11 07:21:21] [INFO] [SENDER:ALL] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 07:21:21] [INFO] [SENDER:ALL] Processing special dates
+[2025-09-11 07:21:21] [INFO] [SENDER:ALL] Processing special date: Diwali  for mohsin
+[2025-09-11 07:21:21] [INFO] [SENDER:ALL] Error processing special date ID 13: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 07:21:21] [INFO] [SENDER:ALL] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 07:21:21] [INFO] [SENDER:ALL] Dynamic scheduler processing completed
+[2025-09-11 07:22:18] [INFO] [SENDER:0] Starting dynamic scheduler processing
+[2025-09-11 07:22:18] [INFO] [SENDER:0] Processing one-time scheduled messages
+[2025-09-11 07:22:18] [INFO] [SENDER:0] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:22:18] [INFO] [SENDER:0] Processing recurring schedules
+[2025-09-11 07:22:18] [INFO] [SENDER:0] Processing recurring schedule ID: 23 - dj
+[2025-09-11 07:22:18] [INFO] [SENDER:0] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 07:22:18] [INFO] [SENDER:0] Processing special dates
+[2025-09-11 07:22:18] [INFO] [SENDER:0] Special dates completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:22:18] [INFO] [SENDER:0] Dynamic scheduler processing completed
+[2025-09-11 07:22:18] [INFO] [SENDER:0] Starting scheduled message processing
+[2025-09-11 07:22:18] [INFO] [SENDER:0] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:22:27] [INFO] [SENDER:0] Starting dynamic scheduler processing
+[2025-09-11 07:22:27] [INFO] [SENDER:0] Processing one-time scheduled messages
+[2025-09-11 07:22:27] [INFO] [SENDER:0] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:22:27] [INFO] [SENDER:0] Processing recurring schedules
+[2025-09-11 07:22:27] [INFO] [SENDER:0] Processing recurring schedule ID: 23 - dj
+[2025-09-11 07:22:27] [INFO] [SENDER:0] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 07:22:27] [INFO] [SENDER:0] Processing special dates
+[2025-09-11 07:22:27] [INFO] [SENDER:0] Special dates completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:22:27] [INFO] [SENDER:0] Dynamic scheduler processing completed
+[2025-09-11 07:22:27] [INFO] [SENDER:0] Starting scheduled message processing
+[2025-09-11 07:22:27] [INFO] [SENDER:0] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:33:30] [INFO] [SENDER:ALL] Starting dynamic scheduler processing
+[2025-09-11 07:33:30] [INFO] [SENDER:ALL] Processing one-time scheduled messages
+[2025-09-11 07:33:30] [INFO] [SENDER:ALL] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:33:30] [INFO] [SENDER:ALL] Processing recurring schedules
+[2025-09-11 07:33:30] [INFO] [SENDER:ALL] Processing recurring schedule ID: 23 - dj
+[2025-09-11 07:33:30] [INFO] [SENDER:ALL] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 07:33:30] [INFO] [SENDER:ALL] Processing special dates
+[2025-09-11 07:33:30] [INFO] [SENDER:ALL] Special dates completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:33:30] [INFO] [SENDER:ALL] Dynamic scheduler processing completed
+[2025-09-11 07:34:41] [INFO] [SENDER:ALL] Starting dynamic scheduler processing
+[2025-09-11 07:34:41] [INFO] [SENDER:ALL] Processing one-time scheduled messages
+[2025-09-11 07:34:41] [INFO] [SENDER:ALL] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:34:41] [INFO] [SENDER:ALL] Processing recurring schedules
+[2025-09-11 07:34:41] [INFO] [SENDER:ALL] Processing recurring schedule ID: 23 - dj
+[2025-09-11 07:34:41] [INFO] [SENDER:ALL] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 07:34:41] [INFO] [SENDER:ALL] Processing special dates
+[2025-09-11 07:34:41] [INFO] [SENDER:ALL] Processing special date: Diwali  for Dayanand Navnath Jagdale
+[2025-09-11 07:34:41] [INFO] [SENDER:ALL] Error processing special date ID 14: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 07:34:41] [INFO] [SENDER:ALL] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 07:34:41] [INFO] [SENDER:ALL] Dynamic scheduler processing completed
+[2025-09-11 07:35:30] [INFO] [SENDER:ALL] Starting dynamic scheduler processing
+[2025-09-11 07:35:30] [INFO] [SENDER:ALL] Processing one-time scheduled messages
+[2025-09-11 07:35:30] [INFO] [SENDER:ALL] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:35:30] [INFO] [SENDER:ALL] Processing recurring schedules
+[2025-09-11 07:35:30] [INFO] [SENDER:ALL] Processing recurring schedule ID: 23 - dj
+[2025-09-11 07:35:30] [INFO] [SENDER:ALL] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 07:35:30] [INFO] [SENDER:ALL] Processing special dates
+[2025-09-11 07:35:30] [INFO] [SENDER:ALL] Processing special date: Diwali  for Dayanand Navnath Jagdale
+[2025-09-11 07:35:30] [INFO] [SENDER:ALL] Error processing special date ID 14: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 07:35:30] [INFO] [SENDER:ALL] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 07:35:30] [INFO] [SENDER:ALL] Dynamic scheduler processing completed
+[2025-09-11 07:35:49] [INFO] [SENDER:0] Starting dynamic scheduler processing
+[2025-09-11 07:35:49] [INFO] [SENDER:0] Processing one-time scheduled messages
+[2025-09-11 07:35:49] [INFO] [SENDER:0] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:35:49] [INFO] [SENDER:0] Processing recurring schedules
+[2025-09-11 07:35:49] [INFO] [SENDER:0] Processing recurring schedule ID: 23 - dj
+[2025-09-11 07:35:49] [INFO] [SENDER:0] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 07:35:49] [INFO] [SENDER:0] Processing special dates
+[2025-09-11 07:35:49] [INFO] [SENDER:0] Processing special date: Diwali  for Dayanand Navnath Jagdale
+[2025-09-11 07:35:49] [INFO] [SENDER:0] Error processing special date ID 14: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 07:35:49] [INFO] [SENDER:0] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 07:35:49] [INFO] [SENDER:0] Dynamic scheduler processing completed
+[2025-09-11 07:35:49] [INFO] [SENDER:0] Starting scheduled message processing
+[2025-09-11 07:35:49] [INFO] [SENDER:0] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:37:18] [INFO] [SENDER:ALL] Starting dynamic scheduler processing
+[2025-09-11 07:37:18] [INFO] [SENDER:ALL] Processing one-time scheduled messages
+[2025-09-11 07:37:18] [INFO] [SENDER:ALL] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:37:18] [INFO] [SENDER:ALL] Processing recurring schedules
+[2025-09-11 07:37:18] [INFO] [SENDER:ALL] Processing recurring schedule ID: 23 - dj
+[2025-09-11 07:37:18] [INFO] [SENDER:ALL] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 07:37:18] [INFO] [SENDER:ALL] Processing special dates
+[2025-09-11 07:37:18] [INFO] [SENDER:ALL] Processing special date: Diwali  for Dayanand Navnath Jagdale
+[2025-09-11 07:37:18] [INFO] [SENDER:ALL] Error processing special date ID 14: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 07:37:18] [INFO] [SENDER:ALL] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 07:37:18] [INFO] [SENDER:ALL] Dynamic scheduler processing completed
+[2025-09-11 07:41:05] [INFO] [SENDER:0] Starting dynamic scheduler processing
+[2025-09-11 07:41:05] [INFO] [SENDER:0] Processing one-time scheduled messages
+[2025-09-11 07:41:05] [INFO] [SENDER:0] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:41:05] [INFO] [SENDER:0] Processing recurring schedules
+[2025-09-11 07:41:05] [INFO] [SENDER:0] Processing recurring schedule ID: 23 - dj
+[2025-09-11 07:41:05] [INFO] [SENDER:0] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 07:41:05] [INFO] [SENDER:0] Processing special dates
+[2025-09-11 07:41:05] [INFO] [SENDER:0] Processing special date: Diwali  for Dayanand Navnath Jagdale
+[2025-09-11 07:41:05] [INFO] [SENDER:0] Error processing special date ID 14: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 07:41:05] [INFO] [SENDER:0] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 07:41:05] [INFO] [SENDER:0] Dynamic scheduler processing completed
+[2025-09-11 07:41:05] [INFO] [SENDER:0] Starting scheduled message processing
+[2025-09-11 07:41:05] [INFO] [SENDER:0] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:42:02] [INFO] [SENDER:0] Starting dynamic scheduler processing
+[2025-09-11 07:42:02] [INFO] [SENDER:0] Processing one-time scheduled messages
+[2025-09-11 07:42:02] [INFO] [SENDER:0] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:42:02] [INFO] [SENDER:0] Processing recurring schedules
+[2025-09-11 07:42:02] [INFO] [SENDER:0] Processing recurring schedule ID: 23 - dj
+[2025-09-11 07:42:02] [INFO] [SENDER:0] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 07:42:02] [INFO] [SENDER:0] Processing special dates
+[2025-09-11 07:42:02] [INFO] [SENDER:0] Processing special date: Diwali  for Dayanand Navnath Jagdale
+[2025-09-11 07:42:02] [INFO] [SENDER:0] Error processing special date ID 14: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 07:42:02] [INFO] [SENDER:0] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 07:42:02] [INFO] [SENDER:0] Dynamic scheduler processing completed
+[2025-09-11 07:42:02] [INFO] [SENDER:0] Starting scheduled message processing
+[2025-09-11 07:42:02] [INFO] [SENDER:0] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:42:31] [INFO] [SENDER:0] Starting dynamic scheduler processing
+[2025-09-11 07:42:31] [INFO] [SENDER:0] Processing one-time scheduled messages
+[2025-09-11 07:42:31] [INFO] [SENDER:0] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:42:31] [INFO] [SENDER:0] Processing recurring schedules
+[2025-09-11 07:42:31] [INFO] [SENDER:0] Processing recurring schedule ID: 23 - dj
+[2025-09-11 07:42:31] [INFO] [SENDER:0] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 07:42:31] [INFO] [SENDER:0] Processing special dates
+[2025-09-11 07:42:31] [INFO] [SENDER:0] Processing special date: Diwali  for Dayanand Navnath Jagdale
+[2025-09-11 07:42:31] [INFO] [SENDER:0] Error processing special date ID 14: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 07:42:31] [INFO] [SENDER:0] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 07:42:31] [INFO] [SENDER:0] Dynamic scheduler processing completed
+[2025-09-11 07:42:31] [INFO] [SENDER:0] Starting scheduled message processing
+[2025-09-11 07:42:31] [INFO] [SENDER:0] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:43:18] [INFO] [SENDER:0] Starting dynamic scheduler processing
+[2025-09-11 07:43:18] [INFO] [SENDER:0] Processing one-time scheduled messages
+[2025-09-11 07:43:18] [INFO] [SENDER:0] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:43:18] [INFO] [SENDER:0] Processing recurring schedules
+[2025-09-11 07:43:18] [INFO] [SENDER:0] Processing recurring schedule ID: 23 - dj
+[2025-09-11 07:43:18] [INFO] [SENDER:0] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 07:43:18] [INFO] [SENDER:0] Processing special dates
+[2025-09-11 07:43:18] [INFO] [SENDER:0] Processing special date: Diwali  for Dayanand Navnath Jagdale
+[2025-09-11 07:43:18] [INFO] [SENDER:0] Error processing special date ID 14: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 07:43:18] [INFO] [SENDER:0] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 07:43:18] [INFO] [SENDER:0] Dynamic scheduler processing completed
+[2025-09-11 07:43:18] [INFO] [SENDER:0] Starting scheduled message processing
+[2025-09-11 07:43:18] [INFO] [SENDER:0] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:50:35] [INFO] [SENDER:0] Starting dynamic scheduler processing
+[2025-09-11 07:50:35] [INFO] [SENDER:0] Processing one-time scheduled messages
+[2025-09-11 07:50:35] [INFO] [SENDER:0] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:50:35] [INFO] [SENDER:0] Processing recurring schedules
+[2025-09-11 07:50:35] [INFO] [SENDER:0] Processing recurring schedule ID: 23 - dj
+[2025-09-11 07:50:35] [INFO] [SENDER:0] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 07:50:35] [INFO] [SENDER:0] Processing special dates
+[2025-09-11 07:50:35] [INFO] [SENDER:0] Processing special date: Diwali  for Dayanand Navnath Jagdale
+[2025-09-11 07:50:35] [INFO] [SENDER:0] Error processing special date ID 14: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 07:50:35] [INFO] [SENDER:0] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 07:50:35] [INFO] [SENDER:0] Dynamic scheduler processing completed
+[2025-09-11 07:50:35] [INFO] [SENDER:0] Starting scheduled message processing
+[2025-09-11 07:50:35] [INFO] [SENDER:0] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:50:47] [INFO] [SENDER:0] Starting dynamic scheduler processing
+[2025-09-11 07:50:47] [INFO] [SENDER:0] Processing one-time scheduled messages
+[2025-09-11 07:50:47] [INFO] [SENDER:0] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:50:47] [INFO] [SENDER:0] Processing recurring schedules
+[2025-09-11 07:50:47] [INFO] [SENDER:0] Processing recurring schedule ID: 23 - dj
+[2025-09-11 07:50:47] [INFO] [SENDER:0] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 07:50:47] [INFO] [SENDER:0] Processing special dates
+[2025-09-11 07:50:47] [INFO] [SENDER:0] Processing special date: Diwali  for Dayanand Navnath Jagdale
+[2025-09-11 07:50:47] [INFO] [SENDER:0] Error processing special date ID 14: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 07:50:47] [INFO] [SENDER:0] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 07:50:47] [INFO] [SENDER:0] Dynamic scheduler processing completed
+[2025-09-11 07:50:47] [INFO] [SENDER:0] Starting scheduled message processing
+[2025-09-11 07:50:47] [INFO] [SENDER:0] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:50:53] [INFO] [SENDER:0] Starting dynamic scheduler processing
+[2025-09-11 07:50:53] [INFO] [SENDER:0] Processing one-time scheduled messages
+[2025-09-11 07:50:53] [INFO] [SENDER:0] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:50:53] [INFO] [SENDER:0] Processing recurring schedules
+[2025-09-11 07:50:53] [INFO] [SENDER:0] Processing recurring schedule ID: 23 - dj
+[2025-09-11 07:50:53] [INFO] [SENDER:0] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 07:50:53] [INFO] [SENDER:0] Processing special dates
+[2025-09-11 07:50:53] [INFO] [SENDER:0] Processing special date: Diwali  for Dayanand Navnath Jagdale
+[2025-09-11 07:50:53] [INFO] [SENDER:0] Error processing special date ID 14: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 07:50:53] [INFO] [SENDER:0] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 07:50:53] [INFO] [SENDER:0] Dynamic scheduler processing completed
+[2025-09-11 07:50:53] [INFO] [SENDER:0] Starting scheduled message processing
+[2025-09-11 07:50:53] [INFO] [SENDER:0] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:51:30] [INFO] [SENDER:0] Starting dynamic scheduler processing
+[2025-09-11 07:51:30] [INFO] [SENDER:0] Processing one-time scheduled messages
+[2025-09-11 07:51:30] [INFO] [SENDER:0] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:51:30] [INFO] [SENDER:0] Processing recurring schedules
+[2025-09-11 07:51:30] [INFO] [SENDER:0] Processing recurring schedule ID: 23 - dj
+[2025-09-11 07:51:30] [INFO] [SENDER:0] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 07:51:30] [INFO] [SENDER:0] Processing special dates
+[2025-09-11 07:51:30] [INFO] [SENDER:0] Processing special date: Diwali  for Dayanand Navnath Jagdale
+[2025-09-11 07:51:30] [INFO] [SENDER:0] Error processing special date ID 14: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 07:51:30] [INFO] [SENDER:0] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 07:51:30] [INFO] [SENDER:0] Dynamic scheduler processing completed
+[2025-09-11 07:51:30] [INFO] [SENDER:0] Starting scheduled message processing
+[2025-09-11 07:51:31] [INFO] [SENDER:0] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:53:19] [INFO] [SENDER:0] Starting dynamic scheduler processing
+[2025-09-11 07:53:19] [INFO] [SENDER:0] Processing one-time scheduled messages
+[2025-09-11 07:53:19] [INFO] [SENDER:0] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:53:19] [INFO] [SENDER:0] Processing recurring schedules
+[2025-09-11 07:53:19] [INFO] [SENDER:0] Processing recurring schedule ID: 23 - dj
+[2025-09-11 07:53:19] [INFO] [SENDER:0] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 07:53:19] [INFO] [SENDER:0] Processing special dates
+[2025-09-11 07:53:19] [INFO] [SENDER:0] Processing special date: Diwali  for Dayanand Navnath Jagdale
+[2025-09-11 07:53:19] [INFO] [SENDER:0] Error processing special date ID 14: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 07:53:19] [INFO] [SENDER:0] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 07:53:19] [INFO] [SENDER:0] Dynamic scheduler processing completed
+[2025-09-11 07:53:19] [INFO] [SENDER:0] Starting scheduled message processing
+[2025-09-11 07:53:19] [INFO] [SENDER:0] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:53:44] [INFO] [SENDER:0] Starting dynamic scheduler processing
+[2025-09-11 07:53:44] [INFO] [SENDER:0] Processing one-time scheduled messages
+[2025-09-11 07:53:44] [INFO] [SENDER:0] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:53:44] [INFO] [SENDER:0] Processing recurring schedules
+[2025-09-11 07:53:44] [INFO] [SENDER:0] Processing recurring schedule ID: 23 - dj
+[2025-09-11 07:53:44] [INFO] [SENDER:0] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 07:53:44] [INFO] [SENDER:0] Processing special dates
+[2025-09-11 07:53:44] [INFO] [SENDER:0] Processing special date: Diwali  for Dayanand Navnath Jagdale
+[2025-09-11 07:53:44] [INFO] [SENDER:0] Error processing special date ID 14: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 07:53:44] [INFO] [SENDER:0] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 07:53:44] [INFO] [SENDER:0] Dynamic scheduler processing completed
+[2025-09-11 07:53:44] [INFO] [SENDER:0] Starting scheduled message processing
+[2025-09-11 07:53:44] [INFO] [SENDER:0] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:55:02] [INFO] [SENDER:0] Starting dynamic scheduler processing
+[2025-09-11 07:55:02] [INFO] [SENDER:0] Processing one-time scheduled messages
+[2025-09-11 07:55:02] [INFO] [SENDER:0] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:55:02] [INFO] [SENDER:0] Processing recurring schedules
+[2025-09-11 07:55:02] [INFO] [SENDER:0] Processing recurring schedule ID: 23 - dj
+[2025-09-11 07:55:02] [INFO] [SENDER:0] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 07:55:02] [INFO] [SENDER:0] Processing special dates
+[2025-09-11 07:55:02] [INFO] [SENDER:0] Processing special date: Diwali  for Dayanand Navnath Jagdale
+[2025-09-11 07:55:02] [INFO] [SENDER:0] Error processing special date ID 14: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 07:55:02] [INFO] [SENDER:0] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 07:55:02] [INFO] [SENDER:0] Dynamic scheduler processing completed
+[2025-09-11 07:55:02] [INFO] [SENDER:0] Starting scheduled message processing
+[2025-09-11 07:55:02] [INFO] [SENDER:0] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:55:29] [INFO] [SENDER:0] Starting dynamic scheduler processing
+[2025-09-11 07:55:29] [INFO] [SENDER:0] Processing one-time scheduled messages
+[2025-09-11 07:55:29] [INFO] [SENDER:0] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:55:29] [INFO] [SENDER:0] Processing recurring schedules
+[2025-09-11 07:55:29] [INFO] [SENDER:0] Processing recurring schedule ID: 23 - dj
+[2025-09-11 07:55:29] [INFO] [SENDER:0] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 07:55:29] [INFO] [SENDER:0] Processing special dates
+[2025-09-11 07:55:29] [INFO] [SENDER:0] Processing special date: Diwali  for Dayanand Navnath Jagdale
+[2025-09-11 07:55:29] [INFO] [SENDER:0] Error processing special date ID 14: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 07:55:29] [INFO] [SENDER:0] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 07:55:29] [INFO] [SENDER:0] Dynamic scheduler processing completed
+[2025-09-11 07:55:29] [INFO] [SENDER:0] Starting scheduled message processing
+[2025-09-11 07:55:29] [INFO] [SENDER:0] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:56:40] [INFO] [SENDER:0] Starting dynamic scheduler processing
+[2025-09-11 07:56:40] [INFO] [SENDER:0] Processing one-time scheduled messages
+[2025-09-11 07:56:40] [INFO] [SENDER:0] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:56:40] [INFO] [SENDER:0] Processing recurring schedules
+[2025-09-11 07:56:40] [INFO] [SENDER:0] Processing recurring schedule ID: 23 - dj
+[2025-09-11 07:56:40] [INFO] [SENDER:0] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 07:56:40] [INFO] [SENDER:0] Processing special dates
+[2025-09-11 07:56:40] [INFO] [SENDER:0] Processing special date: Diwali  for Dayanand Navnath Jagdale
+[2025-09-11 07:56:40] [INFO] [SENDER:0] Error processing special date ID 14: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 07:56:40] [INFO] [SENDER:0] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 07:56:40] [INFO] [SENDER:0] Dynamic scheduler processing completed
+[2025-09-11 07:56:40] [INFO] [SENDER:0] Starting scheduled message processing
+[2025-09-11 07:56:40] [INFO] [SENDER:0] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:56:45] [INFO] [SENDER:0] Starting dynamic scheduler processing
+[2025-09-11 07:56:45] [INFO] [SENDER:0] Processing one-time scheduled messages
+[2025-09-11 07:56:45] [INFO] [SENDER:0] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:56:45] [INFO] [SENDER:0] Processing recurring schedules
+[2025-09-11 07:56:45] [INFO] [SENDER:0] Processing recurring schedule ID: 23 - dj
+[2025-09-11 07:56:46] [INFO] [SENDER:0] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 07:56:46] [INFO] [SENDER:0] Processing special dates
+[2025-09-11 07:56:46] [INFO] [SENDER:0] Processing special date: Diwali  for Dayanand Navnath Jagdale
+[2025-09-11 07:56:46] [INFO] [SENDER:0] Error processing special date ID 14: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 07:56:46] [INFO] [SENDER:0] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 07:56:46] [INFO] [SENDER:0] Dynamic scheduler processing completed
+[2025-09-11 07:56:46] [INFO] [SENDER:0] Starting scheduled message processing
+[2025-09-11 07:56:46] [INFO] [SENDER:0] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:56:46] [INFO] [SENDER:4] Starting birthday message automation
+[2025-09-11 07:56:46] [INFO] [SENDER:4] Processing birthday messages for sender: Mohasin (ID: 4)
+[2025-09-11 07:56:47] [INFO] [SENDER:4] Birthday message sent to: Samir (8669458339)
+[2025-09-11 07:56:47] [INFO] [SENDER:4] Birthday message sent to: Dayanand Navnath Jagdale (9420147052)
+[2025-09-11 07:56:48] [INFO] [SENDER:4] Birthday message automation completed. Messages sent: 2, Errors: 0
+[2025-09-11 07:57:36] [INFO] [SENDER:0] Starting dynamic scheduler processing
+[2025-09-11 07:57:36] [INFO] [SENDER:0] Processing one-time scheduled messages
+[2025-09-11 07:57:36] [INFO] [SENDER:0] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:57:36] [INFO] [SENDER:0] Processing recurring schedules
+[2025-09-11 07:57:36] [INFO] [SENDER:0] Processing recurring schedule ID: 23 - dj
+[2025-09-11 07:57:36] [INFO] [SENDER:0] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 07:57:36] [INFO] [SENDER:0] Processing special dates
+[2025-09-11 07:57:36] [INFO] [SENDER:0] Processing special date: Diwali  for Dayanand Navnath Jagdale
+[2025-09-11 07:57:36] [INFO] [SENDER:0] Error processing special date ID 14: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 07:57:36] [INFO] [SENDER:0] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 07:57:36] [INFO] [SENDER:0] Dynamic scheduler processing completed
+[2025-09-11 07:57:36] [INFO] [SENDER:0] Starting scheduled message processing
+[2025-09-11 07:57:36] [INFO] [SENDER:0] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:58:01] [INFO] [SENDER:0] Starting dynamic scheduler processing
+[2025-09-11 07:58:01] [INFO] [SENDER:0] Processing one-time scheduled messages
+[2025-09-11 07:58:01] [INFO] [SENDER:0] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:58:01] [INFO] [SENDER:0] Processing recurring schedules
+[2025-09-11 07:58:01] [INFO] [SENDER:0] Processing recurring schedule ID: 23 - dj
+[2025-09-11 07:58:01] [INFO] [SENDER:0] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 07:58:01] [INFO] [SENDER:0] Processing special dates
+[2025-09-11 07:58:01] [INFO] [SENDER:0] Processing special date: Diwali  for Dayanand Navnath Jagdale
+[2025-09-11 07:58:01] [INFO] [SENDER:0] Error processing special date ID 14: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 07:58:01] [INFO] [SENDER:0] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 07:58:01] [INFO] [SENDER:0] Dynamic scheduler processing completed
+[2025-09-11 07:58:01] [INFO] [SENDER:0] Starting scheduled message processing
+[2025-09-11 07:58:01] [INFO] [SENDER:0] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:58:21] [INFO] [SENDER:0] Starting dynamic scheduler processing
+[2025-09-11 07:58:21] [INFO] [SENDER:0] Processing one-time scheduled messages
+[2025-09-11 07:58:21] [INFO] [SENDER:0] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:58:21] [INFO] [SENDER:0] Processing recurring schedules
+[2025-09-11 07:58:21] [INFO] [SENDER:0] Processing recurring schedule ID: 23 - dj
+[2025-09-11 07:58:21] [INFO] [SENDER:0] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 07:58:21] [INFO] [SENDER:0] Processing special dates
+[2025-09-11 07:58:21] [INFO] [SENDER:0] Processing special date: Diwali  for Dayanand Navnath Jagdale
+[2025-09-11 07:58:21] [INFO] [SENDER:0] Error processing special date ID 14: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 07:58:21] [INFO] [SENDER:0] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 07:58:21] [INFO] [SENDER:0] Dynamic scheduler processing completed
+[2025-09-11 07:58:21] [INFO] [SENDER:0] Starting scheduled message processing
+[2025-09-11 07:58:21] [INFO] [SENDER:0] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:58:42] [INFO] [SENDER:0] Starting dynamic scheduler processing
+[2025-09-11 07:58:42] [INFO] [SENDER:0] Processing one-time scheduled messages
+[2025-09-11 07:58:42] [INFO] [SENDER:0] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:58:42] [INFO] [SENDER:0] Processing recurring schedules
+[2025-09-11 07:58:42] [INFO] [SENDER:0] Processing recurring schedule ID: 23 - dj
+[2025-09-11 07:58:42] [INFO] [SENDER:0] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 07:58:42] [INFO] [SENDER:0] Processing special dates
+[2025-09-11 07:58:42] [INFO] [SENDER:0] Processing special date: Diwali  for Dayanand Navnath Jagdale
+[2025-09-11 07:58:42] [INFO] [SENDER:0] Error processing special date ID 14: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 07:58:42] [INFO] [SENDER:0] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 07:58:42] [INFO] [SENDER:0] Dynamic scheduler processing completed
+[2025-09-11 07:58:42] [INFO] [SENDER:0] Starting scheduled message processing
+[2025-09-11 07:58:43] [INFO] [SENDER:0] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:58:43] [INFO] [SENDER:4] Starting scheduled message processing
+[2025-09-11 07:58:43] [INFO] [SENDER:4] Processing scheduled message ID: 1340 for sender: Mohasin
+[2025-09-11 07:58:44] [INFO] [SENDER:4] Scheduled message processing completed. Processed: 1, Sent: 1, Failed: 0
+[2025-09-11 07:59:15] [INFO] [SENDER:0] Starting dynamic scheduler processing
+[2025-09-11 07:59:15] [INFO] [SENDER:0] Processing one-time scheduled messages
+[2025-09-11 07:59:15] [INFO] [SENDER:0] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:59:15] [INFO] [SENDER:0] Processing recurring schedules
+[2025-09-11 07:59:15] [INFO] [SENDER:0] Processing recurring schedule ID: 23 - dj
+[2025-09-11 07:59:15] [INFO] [SENDER:0] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 07:59:15] [INFO] [SENDER:0] Processing special dates
+[2025-09-11 07:59:15] [INFO] [SENDER:0] Processing special date: Diwali  for Dayanand Navnath Jagdale
+[2025-09-11 07:59:15] [INFO] [SENDER:0] Error processing special date ID 14: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 07:59:15] [INFO] [SENDER:0] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 07:59:15] [INFO] [SENDER:0] Dynamic scheduler processing completed
+[2025-09-11 07:59:15] [INFO] [SENDER:0] Starting scheduled message processing
+[2025-09-11 07:59:15] [INFO] [SENDER:0] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:59:18] [INFO] [SENDER:0] Starting dynamic scheduler processing
+[2025-09-11 07:59:18] [INFO] [SENDER:0] Processing one-time scheduled messages
+[2025-09-11 07:59:18] [INFO] [SENDER:0] Processing one-time message ID: 1507 | Context: {"sender_id":4,"scheduled_time":"2025-09-11 13:28:00","message_type":"text"}
+[2025-09-11 07:59:18] [SUCCESS] [SENDER:0] One-time message processed successfully | Context: {"message_id":1507,"sent":0,"failed":0}
+[2025-09-11 07:59:18] [INFO] [SENDER:0] One-time schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 07:59:18] [INFO] [SENDER:0] Processing recurring schedules
+[2025-09-11 07:59:18] [INFO] [SENDER:0] Processing recurring schedule ID: 23 - dj
+[2025-09-11 07:59:18] [INFO] [SENDER:0] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 07:59:18] [INFO] [SENDER:0] Processing special dates
+[2025-09-11 07:59:18] [INFO] [SENDER:0] Processing special date: Diwali  for Dayanand Navnath Jagdale
+[2025-09-11 07:59:18] [INFO] [SENDER:0] Error processing special date ID 14: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 07:59:18] [INFO] [SENDER:0] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 07:59:18] [INFO] [SENDER:0] Dynamic scheduler processing completed
+[2025-09-11 07:59:18] [INFO] [SENDER:0] Starting scheduled message processing
+[2025-09-11 07:59:18] [INFO] [SENDER:0] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 07:59:18] [INFO] [SENDER:4] Starting scheduled message processing
+[2025-09-11 07:59:18] [INFO] [SENDER:4] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:00:07] [INFO] [SENDER:0] Starting dynamic scheduler processing
+[2025-09-11 08:00:07] [INFO] [SENDER:0] Processing one-time scheduled messages
+[2025-09-11 08:00:07] [INFO] [SENDER:0] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:00:07] [INFO] [SENDER:0] Processing recurring schedules
+[2025-09-11 08:00:07] [INFO] [SENDER:0] Processing recurring schedule ID: 23 - dj
+[2025-09-11 08:00:07] [INFO] [SENDER:0] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 08:00:07] [INFO] [SENDER:0] Processing special dates
+[2025-09-11 08:00:07] [INFO] [SENDER:0] Processing special date: Diwali  for Dayanand Navnath Jagdale
+[2025-09-11 08:00:07] [INFO] [SENDER:0] Error processing special date ID 14: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 08:00:07] [INFO] [SENDER:0] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 08:00:07] [INFO] [SENDER:0] Dynamic scheduler processing completed
+[2025-09-11 08:00:07] [INFO] [SENDER:0] Starting scheduled message processing
+[2025-09-11 08:00:07] [INFO] [SENDER:0] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:01:14] [INFO] [SENDER:0] Starting dynamic scheduler processing
+[2025-09-11 08:01:14] [INFO] [SENDER:0] Processing one-time scheduled messages
+[2025-09-11 08:01:14] [INFO] [SENDER:0] Processing one-time message ID: 1510 | Context: {"sender_id":4,"scheduled_time":"2025-09-11 13:30:00","message_type":"text"}
+[2025-09-11 08:01:16] [SUCCESS] [SENDER:0] One-time message processed successfully | Context: {"message_id":1510,"sent":2,"failed":0}
+[2025-09-11 08:01:16] [INFO] [SENDER:0] One-time schedules completed. Processed: 1, Sent: 2, Failed: 0
+[2025-09-11 08:01:16] [INFO] [SENDER:0] Processing recurring schedules
+[2025-09-11 08:01:16] [INFO] [SENDER:0] Processing recurring schedule ID: 23 - dj
+[2025-09-11 08:01:16] [INFO] [SENDER:0] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 08:01:17] [INFO] [SENDER:0] Processing special dates
+[2025-09-11 08:01:17] [INFO] [SENDER:0] Processing special date: Diwali  for Dayanand Navnath Jagdale
+[2025-09-11 08:01:17] [INFO] [SENDER:0] Error processing special date ID 14: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 08:01:17] [INFO] [SENDER:0] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 08:01:17] [INFO] [SENDER:0] Dynamic scheduler processing completed
+[2025-09-11 08:01:17] [INFO] [SENDER:0] Starting scheduled message processing
+[2025-09-11 08:01:17] [INFO] [SENDER:0] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:01:17] [INFO] [SENDER:4] Starting scheduled message processing
+[2025-09-11 08:01:17] [INFO] [SENDER:4] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:01:52] [INFO] [SENDER:0] Starting dynamic scheduler processing
+[2025-09-11 08:01:52] [INFO] [SENDER:0] Processing one-time scheduled messages
+[2025-09-11 08:01:52] [INFO] [SENDER:0] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:01:52] [INFO] [SENDER:0] Processing recurring schedules
+[2025-09-11 08:01:52] [INFO] [SENDER:0] Processing recurring schedule ID: 23 - dj
+[2025-09-11 08:01:52] [INFO] [SENDER:0] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 08:01:52] [INFO] [SENDER:0] Processing special dates
+[2025-09-11 08:01:52] [INFO] [SENDER:0] Processing special date: Diwali  for Dayanand Navnath Jagdale
+[2025-09-11 08:01:52] [INFO] [SENDER:0] Error processing special date ID 14: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 08:01:52] [INFO] [SENDER:0] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 08:01:52] [INFO] [SENDER:0] Dynamic scheduler processing completed
+[2025-09-11 08:01:52] [INFO] [SENDER:0] Starting scheduled message processing
+[2025-09-11 08:01:52] [INFO] [SENDER:0] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:03:19] [INFO] [SENDER:0] Starting dynamic scheduler processing
+[2025-09-11 08:03:19] [INFO] [SENDER:0] Processing one-time scheduled messages
+[2025-09-11 08:03:19] [INFO] [SENDER:0] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:03:19] [INFO] [SENDER:0] Processing recurring schedules
+[2025-09-11 08:03:19] [INFO] [SENDER:0] Processing recurring schedule ID: 23 - dj
+[2025-09-11 08:03:19] [INFO] [SENDER:0] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 08:03:19] [INFO] [SENDER:0] Processing special dates
+[2025-09-11 08:03:19] [INFO] [SENDER:0] Processing special date: Diwali  for Dayanand Navnath Jagdale
+[2025-09-11 08:03:19] [INFO] [SENDER:0] Error processing special date ID 14: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 08:03:19] [INFO] [SENDER:0] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 08:03:19] [INFO] [SENDER:0] Dynamic scheduler processing completed
+[2025-09-11 08:03:19] [INFO] [SENDER:0] Starting scheduled message processing
+[2025-09-11 08:03:19] [INFO] [SENDER:0] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:04:50] [INFO] [SENDER:0] Starting dynamic scheduler processing
+[2025-09-11 08:04:50] [INFO] [SENDER:0] Processing one-time scheduled messages
+[2025-09-11 08:04:50] [INFO] [SENDER:0] Processing one-time message ID: 1514 | Context: {"sender_id":4,"scheduled_time":"2025-09-11 13:34:00","message_type":"text"}
+[2025-09-11 08:04:50] [SUCCESS] [SENDER:0] One-time message processed successfully | Context: {"message_id":1514,"sent":0,"failed":0}
+[2025-09-11 08:04:50] [INFO] [SENDER:0] One-time schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 08:04:50] [INFO] [SENDER:0] Processing recurring schedules
+[2025-09-11 08:04:50] [INFO] [SENDER:0] Processing recurring schedule ID: 23 - dj
+[2025-09-11 08:04:50] [INFO] [SENDER:0] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 08:04:50] [INFO] [SENDER:0] Processing special dates
+[2025-09-11 08:04:50] [INFO] [SENDER:0] Processing special date: Diwali  for Dayanand Navnath Jagdale
+[2025-09-11 08:04:50] [INFO] [SENDER:0] Error processing special date ID 14: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 08:04:50] [INFO] [SENDER:0] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 08:04:50] [INFO] [SENDER:0] Dynamic scheduler processing completed
+[2025-09-11 08:04:50] [INFO] [SENDER:0] Starting scheduled message processing
+[2025-09-11 08:04:50] [INFO] [SENDER:0] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:04:59] [INFO] [SENDER:0] Starting dynamic scheduler processing
+[2025-09-11 08:04:59] [INFO] [SENDER:0] Processing one-time scheduled messages
+[2025-09-11 08:04:59] [INFO] [SENDER:0] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:04:59] [INFO] [SENDER:0] Processing recurring schedules
+[2025-09-11 08:04:59] [INFO] [SENDER:0] Processing recurring schedule ID: 23 - dj
+[2025-09-11 08:04:59] [INFO] [SENDER:0] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 08:04:59] [INFO] [SENDER:0] Processing special dates
+[2025-09-11 08:04:59] [INFO] [SENDER:0] Processing special date: Diwali  for Dayanand Navnath Jagdale
+[2025-09-11 08:04:59] [INFO] [SENDER:0] Error processing special date ID 14: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 08:04:59] [INFO] [SENDER:0] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 08:04:59] [INFO] [SENDER:0] Dynamic scheduler processing completed
+[2025-09-11 08:04:59] [INFO] [SENDER:0] Starting scheduled message processing
+[2025-09-11 08:04:59] [INFO] [SENDER:0] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:05:07] [INFO] [SENDER:0] Starting dynamic scheduler processing
+[2025-09-11 08:05:07] [INFO] [SENDER:0] Processing one-time scheduled messages
+[2025-09-11 08:05:07] [INFO] [SENDER:0] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:05:07] [INFO] [SENDER:0] Processing recurring schedules
+[2025-09-11 08:05:07] [INFO] [SENDER:0] Processing recurring schedule ID: 23 - dj
+[2025-09-11 08:05:07] [INFO] [SENDER:0] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 08:05:07] [INFO] [SENDER:0] Processing special dates
+[2025-09-11 08:05:07] [INFO] [SENDER:0] Processing special date: Diwali  for Dayanand Navnath Jagdale
+[2025-09-11 08:05:07] [INFO] [SENDER:0] Error processing special date ID 14: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 08:05:07] [INFO] [SENDER:0] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 08:05:07] [INFO] [SENDER:0] Dynamic scheduler processing completed
+[2025-09-11 08:05:07] [INFO] [SENDER:0] Starting scheduled message processing
+[2025-09-11 08:05:07] [INFO] [SENDER:0] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:05:39] [INFO] [SENDER:0] Starting dynamic scheduler processing
+[2025-09-11 08:05:39] [INFO] [SENDER:0] Processing one-time scheduled messages
+[2025-09-11 08:05:39] [INFO] [SENDER:0] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:05:39] [INFO] [SENDER:0] Processing recurring schedules
+[2025-09-11 08:05:39] [INFO] [SENDER:0] Processing recurring schedule ID: 23 - dj
+[2025-09-11 08:05:39] [INFO] [SENDER:0] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 08:05:39] [INFO] [SENDER:0] Processing special dates
+[2025-09-11 08:05:39] [INFO] [SENDER:0] Processing special date: Diwali  for Dayanand Navnath Jagdale
+[2025-09-11 08:05:39] [INFO] [SENDER:0] Error processing special date ID 14: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 08:05:39] [INFO] [SENDER:0] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 08:05:39] [INFO] [SENDER:0] Dynamic scheduler processing completed
+[2025-09-11 08:05:39] [INFO] [SENDER:0] Starting scheduled message processing
+[2025-09-11 08:05:39] [INFO] [SENDER:0] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:07:23] [INFO] [SENDER:0] Starting dynamic scheduler processing
+[2025-09-11 08:07:23] [INFO] [SENDER:0] Processing one-time scheduled messages
+[2025-09-11 08:07:23] [INFO] [SENDER:0] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:07:23] [INFO] [SENDER:0] Processing recurring schedules
+[2025-09-11 08:07:23] [INFO] [SENDER:0] Processing recurring schedule ID: 23 - dj
+[2025-09-11 08:07:23] [INFO] [SENDER:0] Processing recurring schedule ID: 25 - s
+[2025-09-11 08:07:24] [INFO] [SENDER:0] Recurring schedules completed. Processed: 2, Sent: 1, Failed: 0
+[2025-09-11 08:07:24] [INFO] [SENDER:0] Processing special dates
+[2025-09-11 08:07:24] [INFO] [SENDER:0] Processing special date: Diwali  for Dayanand Navnath Jagdale
+[2025-09-11 08:07:24] [INFO] [SENDER:0] Error processing special date ID 14: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 08:07:24] [INFO] [SENDER:0] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 08:07:24] [INFO] [SENDER:0] Dynamic scheduler processing completed
+[2025-09-11 08:07:24] [INFO] [SENDER:0] Starting scheduled message processing
+[2025-09-11 08:07:24] [INFO] [SENDER:0] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:07:34] [INFO] [SENDER:ALL] Starting dynamic scheduler processing
+[2025-09-11 08:07:34] [INFO] [SENDER:ALL] Processing one-time scheduled messages
+[2025-09-11 08:07:34] [INFO] [SENDER:ALL] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:07:34] [INFO] [SENDER:ALL] Processing recurring schedules
+[2025-09-11 08:07:34] [INFO] [SENDER:ALL] Processing recurring schedule ID: 23 - dj
+[2025-09-11 08:07:34] [INFO] [SENDER:ALL] Processing recurring schedule ID: 25 - s
+[2025-09-11 08:07:34] [INFO] [SENDER:ALL] Recurring schedules completed. Processed: 2, Sent: 0, Failed: 0
+[2025-09-11 08:07:34] [INFO] [SENDER:ALL] Processing special dates
+[2025-09-11 08:07:34] [INFO] [SENDER:ALL] Processing special date: Diwali  for Dayanand Navnath Jagdale
+[2025-09-11 08:07:34] [INFO] [SENDER:ALL] Error processing special date ID 14: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 08:07:34] [INFO] [SENDER:ALL] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 08:07:34] [INFO] [SENDER:ALL] Dynamic scheduler processing completed
+[2025-09-11 08:07:50] [INFO] [SENDER:ALL] Starting dynamic scheduler processing
+[2025-09-11 08:07:50] [INFO] [SENDER:ALL] Processing one-time scheduled messages
+[2025-09-11 08:07:50] [INFO] [SENDER:ALL] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:07:50] [INFO] [SENDER:ALL] Processing recurring schedules
+[2025-09-11 08:07:50] [INFO] [SENDER:ALL] Processing recurring schedule ID: 23 - dj
+[2025-09-11 08:07:50] [INFO] [SENDER:ALL] Processing recurring schedule ID: 25 - s
+[2025-09-11 08:07:50] [INFO] [SENDER:ALL] Recurring schedules completed. Processed: 2, Sent: 0, Failed: 0
+[2025-09-11 08:07:50] [INFO] [SENDER:ALL] Processing special dates
+[2025-09-11 08:07:50] [INFO] [SENDER:ALL] Processing special date: Diwali  for Dayanand Navnath Jagdale
+[2025-09-11 08:07:50] [INFO] [SENDER:ALL] Error processing special date ID 14: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 08:07:50] [INFO] [SENDER:ALL] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 08:07:50] [INFO] [SENDER:ALL] Dynamic scheduler processing completed
+[2025-09-11 08:08:35] [INFO] [SENDER:ALL] Starting dynamic scheduler processing
+[2025-09-11 08:08:35] [INFO] [SENDER:ALL] Processing one-time scheduled messages
+[2025-09-11 08:08:35] [INFO] [SENDER:ALL] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:08:35] [INFO] [SENDER:ALL] Processing recurring schedules
+[2025-09-11 08:08:35] [INFO] [SENDER:ALL] Processing recurring schedule ID: 23 - dj
+[2025-09-11 08:08:36] [INFO] [SENDER:ALL] Processing recurring schedule ID: 25 - s
+[2025-09-11 08:08:36] [INFO] [SENDER:ALL] Recurring schedules completed. Processed: 2, Sent: 0, Failed: 0
+[2025-09-11 08:08:36] [INFO] [SENDER:ALL] Processing special dates
+[2025-09-11 08:08:36] [INFO] [SENDER:ALL] Processing special date: Diwali  for Dayanand Navnath Jagdale
+[2025-09-11 08:08:36] [INFO] [SENDER:ALL] Error processing special date ID 14: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 08:08:36] [INFO] [SENDER:ALL] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 08:08:36] [INFO] [SENDER:ALL] Dynamic scheduler processing completed
+[2025-09-11 08:08:45] [INFO] [SENDER:ALL] Starting dynamic scheduler processing
+[2025-09-11 08:08:45] [INFO] [SENDER:ALL] Processing one-time scheduled messages
+[2025-09-11 08:08:45] [INFO] [SENDER:ALL] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:08:45] [INFO] [SENDER:ALL] Processing recurring schedules
+[2025-09-11 08:08:45] [INFO] [SENDER:ALL] Processing recurring schedule ID: 23 - dj
+[2025-09-11 08:08:45] [INFO] [SENDER:ALL] Processing recurring schedule ID: 25 - s
+[2025-09-11 08:08:45] [INFO] [SENDER:ALL] Recurring schedules completed. Processed: 2, Sent: 0, Failed: 0
+[2025-09-11 08:08:45] [INFO] [SENDER:ALL] Processing special dates
+[2025-09-11 08:08:45] [INFO] [SENDER:ALL] Processing special date: Diwali  for Dayanand Navnath Jagdale
+[2025-09-11 08:08:45] [INFO] [SENDER:ALL] Error processing special date ID 14: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 08:08:45] [INFO] [SENDER:ALL] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 08:08:45] [INFO] [SENDER:ALL] Dynamic scheduler processing completed
+[2025-09-11 08:09:48] [INFO] [SENDER:ALL] Starting dynamic scheduler processing
+[2025-09-11 08:09:48] [INFO] [SENDER:ALL] Processing one-time scheduled messages
+[2025-09-11 08:09:48] [INFO] [SENDER:ALL] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:09:48] [INFO] [SENDER:ALL] Processing recurring schedules
+[2025-09-11 08:09:48] [INFO] [SENDER:ALL] Processing recurring schedule ID: 22 - djcu
+[2025-09-11 08:09:48] [INFO] [SENDER:ALL] Processing recurring schedule ID: 23 - dj
+[2025-09-11 08:09:48] [INFO] [SENDER:ALL] Processing recurring schedule ID: 25 - s
+[2025-09-11 08:09:48] [INFO] [SENDER:ALL] Recurring schedules completed. Processed: 3, Sent: 0, Failed: 0
+[2025-09-11 08:09:48] [INFO] [SENDER:ALL] Processing special dates
+[2025-09-11 08:09:48] [INFO] [SENDER:ALL] Processing special date: Diwali  for Dayanand Navnath Jagdale
+[2025-09-11 08:09:48] [INFO] [SENDER:ALL] Error processing special date ID 14: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 08:09:48] [INFO] [SENDER:ALL] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 08:09:48] [INFO] [SENDER:ALL] Dynamic scheduler processing completed
+[2025-09-11 08:09:54] [INFO] [SENDER:ALL] Starting dynamic scheduler processing
+[2025-09-11 08:09:54] [INFO] [SENDER:ALL] Processing one-time scheduled messages
+[2025-09-11 08:09:54] [INFO] [SENDER:ALL] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:09:54] [INFO] [SENDER:ALL] Processing recurring schedules
+[2025-09-11 08:09:54] [INFO] [SENDER:ALL] Processing recurring schedule ID: 22 - djcu
+[2025-09-11 08:09:54] [INFO] [SENDER:ALL] Processing recurring schedule ID: 23 - dj
+[2025-09-11 08:09:54] [INFO] [SENDER:ALL] Processing recurring schedule ID: 25 - s
+[2025-09-11 08:09:54] [INFO] [SENDER:ALL] Recurring schedules completed. Processed: 3, Sent: 0, Failed: 0
+[2025-09-11 08:09:54] [INFO] [SENDER:ALL] Processing special dates
+[2025-09-11 08:09:54] [INFO] [SENDER:ALL] Processing special date: Diwali  for Dayanand Navnath Jagdale
+[2025-09-11 08:09:54] [INFO] [SENDER:ALL] Error processing special date ID 14: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 08:09:54] [INFO] [SENDER:ALL] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 08:09:54] [INFO] [SENDER:ALL] Dynamic scheduler processing completed
+[2025-09-11 08:09:59] [INFO] [SENDER:ALL] Starting dynamic scheduler processing
+[2025-09-11 08:09:59] [INFO] [SENDER:ALL] Processing one-time scheduled messages
+[2025-09-11 08:09:59] [INFO] [SENDER:ALL] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:09:59] [INFO] [SENDER:ALL] Processing recurring schedules
+[2025-09-11 08:09:59] [INFO] [SENDER:ALL] Processing recurring schedule ID: 22 - djcu
+[2025-09-11 08:09:59] [INFO] [SENDER:ALL] Processing recurring schedule ID: 23 - dj
+[2025-09-11 08:09:59] [INFO] [SENDER:ALL] Processing recurring schedule ID: 25 - s
+[2025-09-11 08:09:59] [INFO] [SENDER:ALL] Recurring schedules completed. Processed: 3, Sent: 0, Failed: 0
+[2025-09-11 08:09:59] [INFO] [SENDER:ALL] Processing special dates
+[2025-09-11 08:09:59] [INFO] [SENDER:ALL] Processing special date: Diwali  for Dayanand Navnath Jagdale
+[2025-09-11 08:09:59] [INFO] [SENDER:ALL] Error processing special date ID 14: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 08:09:59] [INFO] [SENDER:ALL] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 08:09:59] [INFO] [SENDER:ALL] Dynamic scheduler processing completed
+[2025-09-11 08:10:06] [INFO] [SENDER:ALL] Starting dynamic scheduler processing
+[2025-09-11 08:10:06] [INFO] [SENDER:ALL] Processing one-time scheduled messages
+[2025-09-11 08:10:06] [INFO] [SENDER:ALL] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:10:06] [INFO] [SENDER:ALL] Processing recurring schedules
+[2025-09-11 08:10:06] [INFO] [SENDER:ALL] Processing recurring schedule ID: 22 - djcu
+[2025-09-11 08:10:06] [INFO] [SENDER:ALL] Processing recurring schedule ID: 23 - dj
+[2025-09-11 08:10:06] [INFO] [SENDER:ALL] Processing recurring schedule ID: 25 - s
+[2025-09-11 08:10:06] [INFO] [SENDER:ALL] Recurring schedules completed. Processed: 3, Sent: 0, Failed: 0
+[2025-09-11 08:10:06] [INFO] [SENDER:ALL] Processing special dates
+[2025-09-11 08:10:06] [INFO] [SENDER:ALL] Processing special date: Diwali  for Dayanand Navnath Jagdale
+[2025-09-11 08:10:06] [INFO] [SENDER:ALL] Error processing special date ID 14: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 08:10:06] [INFO] [SENDER:ALL] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 08:10:06] [INFO] [SENDER:ALL] Dynamic scheduler processing completed
+[2025-09-11 08:13:02] [INFO] [SENDER:ALL] Starting dynamic scheduler processing
+[2025-09-11 08:13:03] [INFO] [SENDER:ALL] Processing one-time scheduled messages
+[2025-09-11 08:13:03] [INFO] [SENDER:ALL] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:13:03] [INFO] [SENDER:ALL] Processing recurring schedules
+[2025-09-11 08:13:03] [INFO] [SENDER:ALL] Recurring schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:13:03] [INFO] [SENDER:ALL] Processing special dates
+[2025-09-11 08:13:03] [INFO] [SENDER:ALL] Processing special date: Diwali  for Dayanand Navnath Jagdale
+[2025-09-11 08:13:03] [INFO] [SENDER:ALL] Error processing special date ID 14: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 08:13:03] [INFO] [SENDER:ALL] Processing special date: hiihi for mohsin
+[2025-09-11 08:13:03] [INFO] [SENDER:ALL] Error processing special date ID 15: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 08:13:03] [INFO] [SENDER:ALL] Special dates completed. Processed: 0, Sent: 0, Failed: 2
+[2025-09-11 08:13:03] [INFO] [SENDER:ALL] Dynamic scheduler processing completed
+[2025-09-11 08:13:30] [INFO] [SENDER:ALL] Starting dynamic scheduler processing
+[2025-09-11 08:13:30] [INFO] [SENDER:ALL] Processing one-time scheduled messages
+[2025-09-11 08:13:30] [INFO] [SENDER:ALL] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:13:30] [INFO] [SENDER:ALL] Processing recurring schedules
+[2025-09-11 08:13:30] [INFO] [SENDER:ALL] Recurring schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:13:30] [INFO] [SENDER:ALL] Processing special dates
+[2025-09-11 08:13:30] [INFO] [SENDER:ALL] Processing special date: Diwali  for Dayanand Navnath Jagdale
+[2025-09-11 08:13:30] [INFO] [SENDER:ALL] Error processing special date ID 14: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 08:13:30] [INFO] [SENDER:ALL] Processing special date: hiihi for mohsin
+[2025-09-11 08:13:30] [INFO] [SENDER:ALL] Error processing special date ID 15: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 08:13:30] [INFO] [SENDER:ALL] Special dates completed. Processed: 0, Sent: 0, Failed: 2
+[2025-09-11 08:13:30] [INFO] [SENDER:ALL] Dynamic scheduler processing completed
+[2025-09-11 08:14:09] [INFO] [SENDER:ALL] Starting dynamic scheduler processing
+[2025-09-11 08:14:09] [INFO] [SENDER:ALL] Processing one-time scheduled messages
+[2025-09-11 08:14:09] [INFO] [SENDER:ALL] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:14:09] [INFO] [SENDER:ALL] Processing recurring schedules
+[2025-09-11 08:14:09] [INFO] [SENDER:ALL] Recurring schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:14:09] [INFO] [SENDER:ALL] Processing special dates
+[2025-09-11 08:14:09] [INFO] [SENDER:ALL] Processing special date: Diwali  for Dayanand Navnath Jagdale
+[2025-09-11 08:14:09] [INFO] [SENDER:ALL] Error processing special date ID 14: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 08:14:09] [INFO] [SENDER:ALL] Processing special date: hiihi for mohsin
+[2025-09-11 08:14:09] [INFO] [SENDER:ALL] Error processing special date ID 15: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 08:14:09] [INFO] [SENDER:ALL] Special dates completed. Processed: 0, Sent: 0, Failed: 2
+[2025-09-11 08:14:09] [INFO] [SENDER:ALL] Dynamic scheduler processing completed
+[2025-09-11 08:14:24] [INFO] [SENDER:ALL] Starting dynamic scheduler processing
+[2025-09-11 08:14:24] [INFO] [SENDER:ALL] Processing one-time scheduled messages
+[2025-09-11 08:14:24] [INFO] [SENDER:ALL] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:14:24] [INFO] [SENDER:ALL] Processing recurring schedules
+[2025-09-11 08:14:24] [INFO] [SENDER:ALL] Recurring schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:14:24] [INFO] [SENDER:ALL] Processing special dates
+[2025-09-11 08:14:24] [INFO] [SENDER:ALL] Processing special date: Diwali  for Dayanand Navnath Jagdale
+[2025-09-11 08:14:24] [INFO] [SENDER:ALL] Error processing special date ID 14: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 08:14:24] [INFO] [SENDER:ALL] Processing special date: hiihi for mohsin
+[2025-09-11 08:14:24] [INFO] [SENDER:ALL] Error processing special date ID 15: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 08:14:24] [INFO] [SENDER:ALL] Special dates completed. Processed: 0, Sent: 0, Failed: 2
+[2025-09-11 08:14:24] [INFO] [SENDER:ALL] Dynamic scheduler processing completed
+[2025-09-11 08:14:29] [INFO] [SENDER:ALL] Starting dynamic scheduler processing
+[2025-09-11 08:14:29] [INFO] [SENDER:ALL] Processing one-time scheduled messages
+[2025-09-11 08:14:29] [INFO] [SENDER:ALL] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:14:29] [INFO] [SENDER:ALL] Processing recurring schedules
+[2025-09-11 08:14:29] [INFO] [SENDER:ALL] Recurring schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:14:29] [INFO] [SENDER:ALL] Processing special dates
+[2025-09-11 08:14:29] [INFO] [SENDER:ALL] Processing special date: Diwali  for Dayanand Navnath Jagdale
+[2025-09-11 08:14:29] [INFO] [SENDER:ALL] Error processing special date ID 14: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 08:14:29] [INFO] [SENDER:ALL] Processing special date: hiihi for mohsin
+[2025-09-11 08:14:29] [INFO] [SENDER:ALL] Error processing special date ID 15: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 08:14:29] [INFO] [SENDER:ALL] Special dates completed. Processed: 0, Sent: 0, Failed: 2
+[2025-09-11 08:14:29] [INFO] [SENDER:ALL] Dynamic scheduler processing completed
+[2025-09-11 08:14:50] [INFO] [SENDER:ALL] Starting dynamic scheduler processing
+[2025-09-11 08:14:50] [INFO] [SENDER:ALL] Processing one-time scheduled messages
+[2025-09-11 08:14:50] [INFO] [SENDER:ALL] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:14:50] [INFO] [SENDER:ALL] Processing recurring schedules
+[2025-09-11 08:14:50] [INFO] [SENDER:ALL] Recurring schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:14:50] [INFO] [SENDER:ALL] Processing special dates
+[2025-09-11 08:14:50] [INFO] [SENDER:ALL] Processing special date: Diwali  for Dayanand Navnath Jagdale
+[2025-09-11 08:14:50] [INFO] [SENDER:ALL] Error processing special date ID 14: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 08:14:50] [INFO] [SENDER:ALL] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 08:14:50] [INFO] [SENDER:ALL] Dynamic scheduler processing completed
+[2025-09-11 08:15:03] [INFO] [SENDER:ALL] Starting dynamic scheduler processing
+[2025-09-11 08:15:03] [INFO] [SENDER:ALL] Processing one-time scheduled messages
+[2025-09-11 08:15:03] [INFO] [SENDER:ALL] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:15:03] [INFO] [SENDER:ALL] Processing recurring schedules
+[2025-09-11 08:15:03] [INFO] [SENDER:ALL] Recurring schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:15:03] [INFO] [SENDER:ALL] Processing special dates
+[2025-09-11 08:15:03] [INFO] [SENDER:ALL] Processing special date: Diwali  for Dayanand Navnath Jagdale
+[2025-09-11 08:15:03] [INFO] [SENDER:ALL] Error processing special date ID 14: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 08:15:03] [INFO] [SENDER:ALL] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 08:15:03] [INFO] [SENDER:ALL] Dynamic scheduler processing completed
+[2025-09-11 08:19:10] [INFO] [SENDER:0] Starting dynamic scheduler processing
+[2025-09-11 08:19:10] [INFO] [SENDER:0] Processing one-time scheduled messages
+[2025-09-11 08:19:10] [INFO] [SENDER:0] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:19:10] [INFO] [SENDER:0] Processing recurring schedules
+[2025-09-11 08:19:10] [INFO] [SENDER:0] Processing recurring schedule ID: 25 - hi
+[2025-09-11 08:19:10] [INFO] [SENDER:0] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 08:19:10] [INFO] [SENDER:0] Processing special dates
+[2025-09-11 08:19:10] [INFO] [SENDER:0] Special dates completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:19:10] [INFO] [SENDER:0] Dynamic scheduler processing completed
+[2025-09-11 08:19:10] [INFO] [SENDER:0] Starting scheduled message processing
+[2025-09-11 08:19:10] [INFO] [SENDER:0] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:48:13] [INFO] [SENDER:0] Starting dynamic scheduler processing
+[2025-09-11 08:48:13] [INFO] [SENDER:0] Processing one-time scheduled messages
+[2025-09-11 08:48:13] [INFO] [SENDER:0] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:48:13] [INFO] [SENDER:0] Processing recurring schedules
+[2025-09-11 08:48:13] [INFO] [SENDER:0] Processing recurring schedule ID: 25 - hi
+[2025-09-11 08:48:13] [INFO] [SENDER:0] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 08:48:13] [INFO] [SENDER:0] Processing special dates
+[2025-09-11 08:48:13] [INFO] [SENDER:0] Special dates completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:48:13] [INFO] [SENDER:0] Dynamic scheduler processing completed
+[2025-09-11 08:48:13] [INFO] [SENDER:0] Starting scheduled message processing
+[2025-09-11 08:48:13] [INFO] [SENDER:0] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:48:33] [INFO] [SENDER:0] Starting dynamic scheduler processing
+[2025-09-11 08:48:33] [INFO] [SENDER:0] Processing one-time scheduled messages
+[2025-09-11 08:48:33] [INFO] [SENDER:0] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:48:33] [INFO] [SENDER:0] Processing recurring schedules
+[2025-09-11 08:48:33] [INFO] [SENDER:0] Processing recurring schedule ID: 25 - hi
+[2025-09-11 08:48:33] [INFO] [SENDER:0] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 08:48:33] [INFO] [SENDER:0] Processing special dates
+[2025-09-11 08:48:33] [INFO] [SENDER:0] Special dates completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:48:33] [INFO] [SENDER:0] Dynamic scheduler processing completed
+[2025-09-11 08:48:33] [INFO] [SENDER:0] Starting scheduled message processing
+[2025-09-11 08:48:33] [INFO] [SENDER:0] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:48:33] [INFO] [SENDER:4] Starting scheduled message processing
+[2025-09-11 08:48:33] [INFO] [SENDER:4] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:48:36] [INFO] [SENDER:0] Starting dynamic scheduler processing
+[2025-09-11 08:48:36] [INFO] [SENDER:0] Processing one-time scheduled messages
+[2025-09-11 08:48:36] [INFO] [SENDER:0] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:48:36] [INFO] [SENDER:0] Processing recurring schedules
+[2025-09-11 08:48:36] [INFO] [SENDER:0] Processing recurring schedule ID: 25 - hi
+[2025-09-11 08:48:36] [INFO] [SENDER:0] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 08:48:36] [INFO] [SENDER:0] Processing special dates
+[2025-09-11 08:48:36] [INFO] [SENDER:0] Special dates completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:48:36] [INFO] [SENDER:0] Dynamic scheduler processing completed
+[2025-09-11 08:48:36] [INFO] [SENDER:0] Starting scheduled message processing
+[2025-09-11 08:48:36] [INFO] [SENDER:0] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:48:36] [INFO] [SENDER:4] Starting scheduled message processing
+[2025-09-11 08:48:36] [INFO] [SENDER:4] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:48:56] [INFO] [SENDER:0] Starting dynamic scheduler processing
+[2025-09-11 08:48:56] [INFO] [SENDER:0] Processing one-time scheduled messages
+[2025-09-11 08:48:56] [INFO] [SENDER:0] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:48:56] [INFO] [SENDER:0] Processing recurring schedules
+[2025-09-11 08:48:56] [INFO] [SENDER:0] Processing recurring schedule ID: 25 - hi
+[2025-09-11 08:48:56] [INFO] [SENDER:0] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 08:48:56] [INFO] [SENDER:0] Processing special dates
+[2025-09-11 08:48:56] [INFO] [SENDER:0] Special dates completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:48:56] [INFO] [SENDER:0] Dynamic scheduler processing completed
+[2025-09-11 08:48:56] [INFO] [SENDER:0] Starting scheduled message processing
+[2025-09-11 08:48:56] [INFO] [SENDER:0] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:49:06] [INFO] [SENDER:0] Starting dynamic scheduler processing
+[2025-09-11 08:49:06] [INFO] [SENDER:0] Processing one-time scheduled messages
+[2025-09-11 08:49:06] [INFO] [SENDER:0] Processing one-time message ID: 1560 | Context: {"sender_id":4,"scheduled_time":"2025-09-11 14:18:00","message_type":"text"}
+[2025-09-11 08:49:07] [SUCCESS] [SENDER:0] One-time message processed successfully | Context: {"message_id":1560,"sent":0,"failed":0}
+[2025-09-11 08:49:07] [INFO] [SENDER:0] One-time schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 08:49:07] [INFO] [SENDER:0] Processing recurring schedules
+[2025-09-11 08:49:07] [INFO] [SENDER:0] Processing recurring schedule ID: 25 - hi
+[2025-09-11 08:49:07] [INFO] [SENDER:0] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 08:49:07] [INFO] [SENDER:0] Processing special dates
+[2025-09-11 08:49:07] [INFO] [SENDER:0] Special dates completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:49:07] [INFO] [SENDER:0] Dynamic scheduler processing completed
+[2025-09-11 08:49:07] [INFO] [SENDER:0] Starting scheduled message processing
+[2025-09-11 08:49:07] [INFO] [SENDER:0] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:49:07] [INFO] [SENDER:4] Starting scheduled message processing
+[2025-09-11 08:49:07] [INFO] [SENDER:4] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:49:45] [INFO] [SENDER:0] Starting dynamic scheduler processing
+[2025-09-11 08:49:45] [INFO] [SENDER:0] Processing one-time scheduled messages
+[2025-09-11 08:49:45] [INFO] [SENDER:0] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:49:45] [INFO] [SENDER:0] Processing recurring schedules
+[2025-09-11 08:49:45] [INFO] [SENDER:0] Processing recurring schedule ID: 25 - hi
+[2025-09-11 08:49:45] [INFO] [SENDER:0] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 08:49:45] [INFO] [SENDER:0] Processing special dates
+[2025-09-11 08:49:45] [INFO] [SENDER:0] Special dates completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:49:45] [INFO] [SENDER:0] Dynamic scheduler processing completed
+[2025-09-11 08:49:45] [INFO] [SENDER:0] Starting scheduled message processing
+[2025-09-11 08:49:45] [INFO] [SENDER:0] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:51:12] [INFO] [SENDER:0] Starting dynamic scheduler processing
+[2025-09-11 08:51:12] [INFO] [SENDER:0] Processing one-time scheduled messages
+[2025-09-11 08:51:12] [INFO] [SENDER:0] Processing one-time message ID: 1563 | Context: {"sender_id":4,"scheduled_time":"2025-09-11 14:20:00","message_type":"text"}
+[2025-09-11 08:51:12] [SUCCESS] [SENDER:0] One-time message processed successfully | Context: {"message_id":1563,"sent":0,"failed":0}
+[2025-09-11 08:51:12] [INFO] [SENDER:0] One-time schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 08:51:12] [INFO] [SENDER:0] Processing recurring schedules
+[2025-09-11 08:51:12] [INFO] [SENDER:0] Processing recurring schedule ID: 25 - hi
+[2025-09-11 08:51:12] [INFO] [SENDER:0] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 08:51:12] [INFO] [SENDER:0] Processing special dates
+[2025-09-11 08:51:12] [INFO] [SENDER:0] Special dates completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:51:12] [INFO] [SENDER:0] Dynamic scheduler processing completed
+[2025-09-11 08:51:12] [INFO] [SENDER:0] Starting scheduled message processing
+[2025-09-11 08:51:12] [INFO] [SENDER:0] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:51:12] [INFO] [SENDER:4] Starting scheduled message processing
+[2025-09-11 08:51:12] [INFO] [SENDER:4] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:58:36] [INFO] [SENDER:ALL] Starting dynamic scheduler processing
+[2025-09-11 08:58:36] [INFO] [SENDER:ALL] Processing one-time scheduled messages
+[2025-09-11 08:58:36] [INFO] [SENDER:ALL] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:58:36] [INFO] [SENDER:ALL] Processing recurring schedules
+[2025-09-11 08:58:36] [INFO] [SENDER:ALL] Processing recurring schedule ID: 25 - hi
+[2025-09-11 08:58:36] [INFO] [SENDER:ALL] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 08:58:36] [INFO] [SENDER:ALL] Processing special dates
+[2025-09-11 08:58:36] [INFO] [SENDER:ALL] Special dates completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:58:36] [INFO] [SENDER:ALL] Dynamic scheduler processing completed
+[2025-09-11 08:58:41] [INFO] [SENDER:ALL] Starting dynamic scheduler processing
+[2025-09-11 08:58:41] [INFO] [SENDER:ALL] Processing one-time scheduled messages
+[2025-09-11 08:58:41] [INFO] [SENDER:ALL] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:58:41] [INFO] [SENDER:ALL] Processing recurring schedules
+[2025-09-11 08:58:41] [INFO] [SENDER:ALL] Processing recurring schedule ID: 25 - hi
+[2025-09-11 08:58:41] [INFO] [SENDER:ALL] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 08:58:41] [INFO] [SENDER:ALL] Processing special dates
+[2025-09-11 08:58:41] [INFO] [SENDER:ALL] Special dates completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:58:41] [INFO] [SENDER:ALL] Dynamic scheduler processing completed
+[2025-09-11 08:59:21] [INFO] [SENDER:ALL] Starting dynamic scheduler processing
+[2025-09-11 08:59:21] [INFO] [SENDER:ALL] Processing one-time scheduled messages
+[2025-09-11 08:59:21] [INFO] [SENDER:ALL] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:59:21] [INFO] [SENDER:ALL] Processing recurring schedules
+[2025-09-11 08:59:21] [INFO] [SENDER:ALL] Processing recurring schedule ID: 25 - hi
+[2025-09-11 08:59:21] [INFO] [SENDER:ALL] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 08:59:21] [INFO] [SENDER:ALL] Processing special dates
+[2025-09-11 08:59:21] [INFO] [SENDER:ALL] Processing special date: hiihi for Dayanand Navnath Jagdale
+[2025-09-11 08:59:21] [INFO] [SENDER:ALL] Error processing special date ID 16: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 08:59:21] [INFO] [SENDER:ALL] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 08:59:21] [INFO] [SENDER:ALL] Dynamic scheduler processing completed
+[2025-09-11 08:59:44] [INFO] [SENDER:ALL] Starting dynamic scheduler processing
+[2025-09-11 08:59:44] [INFO] [SENDER:ALL] Processing one-time scheduled messages
+[2025-09-11 08:59:44] [INFO] [SENDER:ALL] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 08:59:44] [INFO] [SENDER:ALL] Processing recurring schedules
+[2025-09-11 08:59:44] [INFO] [SENDER:ALL] Processing recurring schedule ID: 25 - hi
+[2025-09-11 08:59:44] [INFO] [SENDER:ALL] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 08:59:44] [INFO] [SENDER:ALL] Processing special dates
+[2025-09-11 08:59:44] [INFO] [SENDER:ALL] Processing special date: hiihi for Dayanand Navnath Jagdale
+[2025-09-11 08:59:44] [INFO] [SENDER:ALL] Error processing special date ID 16: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 08:59:44] [INFO] [SENDER:ALL] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 08:59:44] [INFO] [SENDER:ALL] Dynamic scheduler processing completed
+[2025-09-11 09:00:01] [INFO] [SENDER:ALL] Starting dynamic scheduler processing
+[2025-09-11 09:00:01] [INFO] [SENDER:ALL] Processing one-time scheduled messages
+[2025-09-11 09:00:01] [INFO] [SENDER:ALL] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 09:00:01] [INFO] [SENDER:ALL] Processing recurring schedules
+[2025-09-11 09:00:01] [INFO] [SENDER:ALL] Processing recurring schedule ID: 25 - hi
+[2025-09-11 09:00:01] [INFO] [SENDER:ALL] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 09:00:01] [INFO] [SENDER:ALL] Processing special dates
+[2025-09-11 09:00:01] [INFO] [SENDER:ALL] Processing special date: hiihi for Dayanand Navnath Jagdale
+[2025-09-11 09:00:01] [INFO] [SENDER:ALL] Error processing special date ID 16: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 09:00:01] [INFO] [SENDER:ALL] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 09:00:01] [INFO] [SENDER:ALL] Dynamic scheduler processing completed
+[2025-09-11 09:00:49] [INFO] [SENDER:ALL] Starting dynamic scheduler processing
+[2025-09-11 09:00:49] [INFO] [SENDER:ALL] Processing one-time scheduled messages
+[2025-09-11 09:00:49] [INFO] [SENDER:ALL] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 09:00:49] [INFO] [SENDER:ALL] Processing recurring schedules
+[2025-09-11 09:00:49] [INFO] [SENDER:ALL] Processing recurring schedule ID: 25 - hi
+[2025-09-11 09:00:49] [INFO] [SENDER:ALL] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 09:00:49] [INFO] [SENDER:ALL] Processing special dates
+[2025-09-11 09:00:49] [INFO] [SENDER:ALL] Processing special date: hiihi for Dayanand Navnath Jagdale
+[2025-09-11 09:00:49] [INFO] [SENDER:ALL] Error processing special date ID 16: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 09:00:49] [INFO] [SENDER:ALL] Processing special date: Diwali  for mohsin
+[2025-09-11 09:00:49] [INFO] [SENDER:ALL] Error processing special date ID 17: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 09:00:49] [INFO] [SENDER:ALL] Special dates completed. Processed: 0, Sent: 0, Failed: 2
+[2025-09-11 09:00:49] [INFO] [SENDER:ALL] Dynamic scheduler processing completed
+[2025-09-11 09:01:14] [INFO] [SENDER:ALL] Starting dynamic scheduler processing
+[2025-09-11 09:01:14] [INFO] [SENDER:ALL] Processing one-time scheduled messages
+[2025-09-11 09:01:14] [INFO] [SENDER:ALL] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 09:01:14] [INFO] [SENDER:ALL] Processing recurring schedules
+[2025-09-11 09:01:14] [INFO] [SENDER:ALL] Processing recurring schedule ID: 25 - hi
+[2025-09-11 09:01:14] [INFO] [SENDER:ALL] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 09:01:14] [INFO] [SENDER:ALL] Processing special dates
+[2025-09-11 09:01:14] [INFO] [SENDER:ALL] Processing special date: Diwali  for mohsin
+[2025-09-11 09:01:14] [INFO] [SENDER:ALL] Error processing special date ID 17: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 09:01:14] [INFO] [SENDER:ALL] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 09:01:14] [INFO] [SENDER:ALL] Dynamic scheduler processing completed
+[2025-09-11 09:01:30] [INFO] [SENDER:ALL] Starting dynamic scheduler processing
+[2025-09-11 09:01:30] [INFO] [SENDER:ALL] Processing one-time scheduled messages
+[2025-09-11 09:01:30] [INFO] [SENDER:ALL] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 09:01:30] [INFO] [SENDER:ALL] Processing recurring schedules
+[2025-09-11 09:01:30] [INFO] [SENDER:ALL] Processing recurring schedule ID: 25 - hi
+[2025-09-11 09:01:30] [INFO] [SENDER:ALL] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 09:01:30] [INFO] [SENDER:ALL] Processing special dates
+[2025-09-11 09:01:30] [INFO] [SENDER:ALL] Processing special date: Diwali  for mohsin
+[2025-09-11 09:01:30] [INFO] [SENDER:ALL] Error processing special date ID 17: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 09:01:30] [INFO] [SENDER:ALL] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 09:01:30] [INFO] [SENDER:ALL] Dynamic scheduler processing completed
+[2025-09-11 09:24:58] [INFO] [SENDER:0] Starting dynamic scheduler processing
+[2025-09-11 09:24:58] [INFO] [SENDER:0] Processing one-time scheduled messages
+[2025-09-11 09:24:58] [INFO] [SENDER:0] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 09:24:58] [INFO] [SENDER:0] Processing recurring schedules
+[2025-09-11 09:24:58] [INFO] [SENDER:0] Processing recurring schedule ID: 25 - hi
+[2025-09-11 09:24:58] [INFO] [SENDER:0] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 09:24:58] [INFO] [SENDER:0] Processing special dates
+[2025-09-11 09:24:58] [INFO] [SENDER:0] Processing special date: Diwali  for mohsin
+[2025-09-11 09:24:58] [INFO] [SENDER:0] Error processing special date ID 17: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 09:24:58] [INFO] [SENDER:0] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 09:24:58] [INFO] [SENDER:0] Dynamic scheduler processing completed
+[2025-09-11 09:24:58] [INFO] [SENDER:0] Starting scheduled message processing
+[2025-09-11 09:24:58] [INFO] [SENDER:0] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 09:26:08] [INFO] [SENDER:0] Starting dynamic scheduler processing
+[2025-09-11 09:26:08] [INFO] [SENDER:0] Processing one-time scheduled messages
+[2025-09-11 09:26:08] [INFO] [SENDER:0] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 09:26:08] [INFO] [SENDER:0] Processing recurring schedules
+[2025-09-11 09:26:08] [INFO] [SENDER:0] Processing recurring schedule ID: 25 - hi
+[2025-09-11 09:26:08] [INFO] [SENDER:0] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 09:26:08] [INFO] [SENDER:0] Processing special dates
+[2025-09-11 09:26:08] [INFO] [SENDER:0] Processing special date: Diwali  for mohsin
+[2025-09-11 09:26:08] [INFO] [SENDER:0] Error processing special date ID 17: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 09:26:08] [INFO] [SENDER:0] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 09:26:08] [INFO] [SENDER:0] Dynamic scheduler processing completed
+[2025-09-11 09:26:08] [INFO] [SENDER:0] Starting scheduled message processing
+[2025-09-11 09:26:08] [INFO] [SENDER:0] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 09:26:10] [INFO] [SENDER:0] Starting dynamic scheduler processing
+[2025-09-11 09:26:10] [INFO] [SENDER:0] Processing one-time scheduled messages
+[2025-09-11 09:26:10] [INFO] [SENDER:0] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 09:26:10] [INFO] [SENDER:0] Processing recurring schedules
+[2025-09-11 09:26:10] [INFO] [SENDER:0] Processing recurring schedule ID: 25 - hi
+[2025-09-11 09:26:10] [INFO] [SENDER:0] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 09:26:10] [INFO] [SENDER:0] Processing special dates
+[2025-09-11 09:26:10] [INFO] [SENDER:0] Processing special date: Diwali  for mohsin
+[2025-09-11 09:26:10] [INFO] [SENDER:0] Error processing special date ID 17: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 09:26:10] [INFO] [SENDER:0] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 09:26:10] [INFO] [SENDER:0] Dynamic scheduler processing completed
+[2025-09-11 09:26:10] [INFO] [SENDER:0] Starting scheduled message processing
+[2025-09-11 09:26:10] [INFO] [SENDER:0] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 09:27:02] [INFO] [SENDER:0] Starting dynamic scheduler processing
+[2025-09-11 09:27:02] [INFO] [SENDER:0] Processing one-time scheduled messages
+[2025-09-11 09:27:02] [INFO] [SENDER:0] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 09:27:02] [INFO] [SENDER:0] Processing recurring schedules
+[2025-09-11 09:27:02] [INFO] [SENDER:0] Processing recurring schedule ID: 25 - hi
+[2025-09-11 09:27:02] [INFO] [SENDER:0] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 09:27:02] [INFO] [SENDER:0] Processing special dates
+[2025-09-11 09:27:02] [INFO] [SENDER:0] Processing special date: Diwali  for mohsin
+[2025-09-11 09:27:02] [INFO] [SENDER:0] Error processing special date ID 17: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 09:27:02] [INFO] [SENDER:0] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 09:27:02] [INFO] [SENDER:0] Dynamic scheduler processing completed
+[2025-09-11 09:27:02] [INFO] [SENDER:0] Starting scheduled message processing
+[2025-09-11 09:27:02] [INFO] [SENDER:0] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 09:27:46] [INFO] [SENDER:0] Starting dynamic scheduler processing
+[2025-09-11 09:27:46] [INFO] [SENDER:0] Processing one-time scheduled messages
+[2025-09-11 09:27:46] [INFO] [SENDER:0] One-time schedules completed. Processed: 0, Sent: 0, Failed: 0
+[2025-09-11 09:27:46] [INFO] [SENDER:0] Processing recurring schedules
+[2025-09-11 09:27:46] [INFO] [SENDER:0] Processing recurring schedule ID: 25 - hi
+[2025-09-11 09:27:46] [INFO] [SENDER:0] Recurring schedules completed. Processed: 1, Sent: 0, Failed: 0
+[2025-09-11 09:27:46] [INFO] [SENDER:0] Processing special dates
+[2025-09-11 09:27:46] [INFO] [SENDER:0] Processing special date: Diwali  for mohsin
+[2025-09-11 09:27:46] [INFO] [SENDER:0] Error processing special date ID 17: SQLSTATE[HY000]: General error: 1366 Incorrect integer value: '' for column 'is_recurring' at row 1
+[2025-09-11 09:27:46] [INFO] [SENDER:0] Special dates completed. Processed: 0, Sent: 0, Failed: 1
+[2025-09-11 09:27:46] [INFO] [SENDER:0] Dynamic scheduler processing completed
+[2025-09-11 09:27:46] [INFO] [SENDER:0] Starting scheduled message processing
+[2025-09-11 09:27:46] [INFO] [SENDER:0] Scheduled message processing completed. Processed: 0, Sent: 0, Failed: 0
